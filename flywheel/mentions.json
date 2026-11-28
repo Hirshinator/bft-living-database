@@ -1,8 +1,8 @@
 {
-  "generated": "2026-11-27 21:53 UTC",
+  "generated": "2026-11-28 20:48 UTC",
   "monitored_total": 1250,
   "swept_this_run": 250,
-  "cursor": 165,
+  "cursor": 415,
   "count": 120,
   "mentions": [
     {
@@ -735,6 +735,15 @@
       "confidence": "high"
     },
     {
+      "entity": "Amjad Masad",
+      "stance": "",
+      "title": "Palestinian-Jordanian-American CEO of Replit Amjad Masad Welcomes Jensen Huang’s Return to NVIDIA - lovin.co",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNLU1WdTZYV2JqZDkyTTVURHJBOW56cEJWa0JFeEp0VGhzQlEwdHRUR3lvVUZENHA3Z0tqNE9OSHQ5ZkI1dFFaSlBWUEg4aklsQTBWckd3UXpQRHNPRVJqMVp3NFlMU09CM0Y5SURtMk9vV1JaS2FmN0JqZnczVkJ6MU5peHY4N2lzcXFnSms3ZVJNeVV6N0xzYkNRRFBlWm5SbWFPZVg0UUstblI2MnI3RmVsUHlQNlRnMlFXVlItbVVLd01sU3Br?oc=5",
+      "date": "Wed, 25 Nov 2026 16:41:23 GMT",
+      "source": "lovin.co",
+      "confidence": "high"
+    },
+    {
       "entity": "Replit",
       "stance": "hostile",
       "title": "Palestinian-Jordanian-American CEO of Replit Amjad Masad Welcomes Jensen Huang’s Return to NVIDIA - lovin.co",
@@ -840,6 +849,15 @@
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSVJoeHJEQmg3SkhkNXg0eVJDRlE2STYxSzBoUDJ0cGhlNlVQMzdXazlJYllNNHRJWE1ROWZ4dnUzYWFIVkFFLUhNQzBqcXNIZDZ0M29qaGxmcVZZb0VGZlo3QTFUNjRWN2Q1V2RfLWhQS08wWFZOUkVISXpmdTBPVGlHRm9MNlB4YlB0RmFwbmp5ZjlINmpkTW9jcVA0dnRieUhER0hLYw?oc=5",
       "date": "Wed, 25 Nov 2026 03:26:24 GMT",
       "source": "Politics Today",
+      "confidence": "high"
+    },
+    {
+      "entity": "Noah Rothman",
+      "stance": "pro",
+      "title": "Watch: Noah Rothman and Scott Horton Debate the Necessity of the Iran War - National Review",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPemk3bWd3TjdlbDFXbFN5SUVLMTRmTTZ1U3Q1bGQ5Smt3TFFzenFjLUlCeHZzV1ltX25jV0dLS1VoUDlqV0x5T1dtYnZLc2l6VEk1VkFYSTVWanNldm91ZVhfNE52SmlONEhyRU1IVG1DZXVNZHFLNTk5ZXhTUXAybzhqNGoxVkppUTlqUG1XY2VQWG9ZZDhrU3N5OEY4WWZFNU9JMHpUT05nTVNXLW00?oc=5",
+      "date": "Wed, 25 Nov 2026 03:16:27 GMT",
+      "source": "National Review",
       "confidence": "high"
     },
     {
@@ -1065,24 +1083,6 @@
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE92bFJGdE15c0o3WmRncjNRV0h3RkNQYWpDamhQM3dnYkxCT0h4alIwWTQyeGVXTERwdFBFYlVQYTEtWnctRWNYQ2d5ZGlHQy1mczZycFJ2aEkwdWlhbWZOS0hKdU5mUWYwOEJGWnFpdGJSZjNxTGxz?oc=5",
       "date": "Wed, 23 Sep 2026 07:00:00 GMT",
       "source": "Democracy Now!",
-      "confidence": "high"
-    },
-    {
-      "entity": "Mike Johnson",
-      "stance": "",
-      "title": "Johnson calls for ‘resolution’ of Iran war - The Hill",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWXZvbHJlMEo3aWpRSjBjeXVQVmFMcm1nanFmV2JTLXp0N2g3bGsybzlIQ0JJeWoyTUtHZEZUbUVKMmFLal9VWGtuYUhrWFJBU2tTMl9NTGpETThxeC1CLWIzSENqRFFELUJ3c2ZiUEl4RkZHT05LSHh5eDFQbTk2a3VB0gGHAUFVX3lxTE1hWng1WWN4TVJLRnp4bHFtLTI0cGxYXzl6Y01waWoyN1NUYnZCTW9LMEVaMEtpNXZoVWxHZFNxcUFXS0ZwUXhZUnJkS3V1SWxZaTBpXzN3Ql9zUXVwU1YzblR5TUxsOWxSZGMtSnFvRlIzNjdyNVNDNXRuRXdaai13V3F5RF9Kbw?oc=5",
-      "date": "Wed, 23 Sep 2026 07:00:00 GMT",
-      "source": "The Hill",
-      "confidence": "high"
-    },
-    {
-      "entity": "Rick Scott",
-      "stance": "",
-      "title": "Sen. Rick Scott (R-FL) Speaks to Reporters on Iran War - C-SPAN",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQnBWZDhpcnVCdHJsUUlzX1liMlprNFhGSWppYzNQamtfNTVpSTBoZ01yUnVBeUw3WnNqczhya1JGa2JFanRDelk2akJXczliMkRsZWxoMGRZOUpiaGt2RmIwZ18yVFhGY3M2d2JvQkZ6eTI2cXhLcjZ4WVpxbEtseTBJVFI4TWtuUnlINzJuYmNocFd3STF5NmdHSmhXSEhXYjhoNGJjV1A?oc=5",
-      "date": "Wed, 23 Sep 2026 07:00:00 GMT",
-      "source": "C-SPAN",
       "confidence": "high"
     }
   ]

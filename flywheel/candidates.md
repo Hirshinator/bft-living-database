@@ -1,4 +1,4 @@
-# Flywheel candidates — 2026-11-27 21:48 UTC
+# Flywheel candidates — 2026-11-28 20:45 UTC
 
 6 new candidate(s) surfaced from monitored channels, not yet in the database.
 Review, verify each on the record, then add. (Once added they drop off automatically.)
