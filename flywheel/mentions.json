@@ -1,8 +1,8 @@
 {
-  "generated": "2026-11-28 20:48 UTC",
+  "generated": "2026-11-29 21:13 UTC",
   "monitored_total": 1250,
   "swept_this_run": 250,
-  "cursor": 415,
+  "cursor": 665,
   "count": 120,
   "mentions": [
     {
@@ -726,12 +726,30 @@
       "confidence": "high"
     },
     {
+      "entity": "Cenk Uygur",
+      "stance": "",
+      "title": "Cenk Uygur blames Israel for Jensen Huang debacle — what?!? - The Hill",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNczhIcl9WQW1WV0NaMEZqVVd5U1JqQWY0QjZpZ25QenFQQVFJcU9QcFl2eHdzQm1mME54T08yQ1FucG1sY1hrajZhWjctWTBQUFpTYnBiOXlIR210dU9KNktmVE4yVlRMNlotSVpObTNvNE5tRTRDQ2tiTWR6akFDWG9USVpUb1XSAYwBQVVfeXFMTlRBdkNtNFRrX2thd2dZaXJINlBGS0xqTGVHSWpkTUpvdEd1LTdSbXlVcUlIdHVzeHA4X21sWGM3aE5CX2hoZ295UF9VT3NWN2R2VTBfQ2JvTHJKZmRhNFZSZV9DXzhiTlVmMElaRTVteDIwUUdhek5lay14NVBYNk1qb2FYX216Y2M4dXA?oc=5",
+      "date": "Wed, 25 Nov 2026 17:28:00 GMT",
+      "source": "The Hill",
+      "confidence": "high"
+    },
+    {
       "entity": "Mike Evans",
       "stance": "",
       "title": "Mike Evans set to become first evangelical Christian to receive Israel’s Presidential Medal of Honor - Ynetnews",
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8yaGw1bF9pd3MzTXhNTHRESUVkTmE1RzNWczBLYzBONXNocm5NVW1EaXRMazBEcVlqZFgzaEJsY1c1NkpwUjRrU0Z5UlVtclpneG8wX1JB?oc=5",
       "date": "Wed, 25 Nov 2026 17:09:34 GMT",
       "source": "Ynetnews",
+      "confidence": "high"
+    },
+    {
+      "entity": "Chris Van Hollen",
+      "stance": "",
+      "title": "Van Hollen’s Challenge to Schumer Highlights Democratic Rift on Israel - The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVDdPRlpmYWwzdTVNWUVURHRCNVBEUTR2TTVkWkloanN5djUtb0pKbVNyTmNoa2pvTHlSdGpEdjFXMDlrREo0bnFhbXZBUUdQWlk5Z01qUk16UnE5SGVILWdBMjJjeTQ3RGFoSHRWcWVzUWRQTGlqZFpycmNVSmszcmgtTDZZRE9PTDVVNQ?oc=5",
+      "date": "Wed, 25 Nov 2026 16:41:30 GMT",
+      "source": "The New York Times",
       "confidence": "high"
     },
     {
@@ -759,6 +777,15 @@
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBLX0k0enJkdGdDRUVvN3lySkI2c1Y2WW5aZFV0cnJoYjRDb2VDOEtVbEtIYnBfeTd6U3ozZWluZUFxOEdlWHJobmk4ZFZDdmViaEM0bUNBQXBIVm8?oc=5",
       "date": "Wed, 25 Nov 2026 16:08:00 GMT",
       "source": "BigGo Finance",
+      "confidence": "high"
+    },
+    {
+      "entity": "Brian Kilmeade",
+      "stance": "",
+      "title": "Fox News: Brian Kilmeade & Rachel Campos-Duffy Get Into Heated Clash Over Iran - TV Insider",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNVloT3p4WFhzc1Y4b3ZmN0NKR0xLOFoxWUtqbDk4UGRuSVMyUWZMWmxobnBjSmhWUXhjcmpCQXUyUXV2d0NJb0FKcWVyc0dpcEVYblBTdzVHbVVpR0pKdDdMZXVWNkIxeHFORWFTMUxqR0hpVnF5QlNIR1JkWGZ0TzRCOGZ4a0lqN1FpR0RvVEJ1MDN2Z2podVk3ay05aVE3eEhDMmx4RjkwQjBIU2tn?oc=5",
+      "date": "Wed, 25 Nov 2026 15:48:02 GMT",
+      "source": "TV Insider",
       "confidence": "high"
     },
     {
@@ -1056,33 +1083,6 @@
       "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOYWlIQW1oczZYME9FTG9YRkZkeHJUMjVFLVVzR3FpTGdqaGYyeWstanlJWEEyUU90alF2aDlsQ09acm43SDZ3Q1BTV29lOGxpMDJBU2FicU5YUEsxY1IzZE1tYmcxQUlSV2pGdVRoSVhiM2Z3OGhzNlc0WENIZnlMYzc3NTV5dExrVHBsRFhRLWlPbnNkWHBJNmg0MWpXWE5aM3M1aE4yZk1qN1djaDBiZmE0VE94X3Q1Z2c2TERwYk1INHR6RnBBMndaRzUyWEEyV3Q0dTR3djI?oc=5",
       "date": "Wed, 23 Sep 2026 10:49:11 GMT",
       "source": "All Israel News",
-      "confidence": "high"
-    },
-    {
-      "entity": "All Israel News",
-      "stance": "",
-      "title": "Trump sidesteps Israel at UN while Jordan, Turkey go on the attack - All Israel News",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQamNxVGxoRGQxMDRPbUFlU2tTQ0JvbnRrZUtmZFdsemhfb3BFX1hsbEtyODRpb1lLeTJfZmIzM2xSSjJyTjV1LXJfVDN0eWwxaS1rRnRvZDZ0ZHAtM0hSMnhwY2Q4RFVqM3BiLWhjZG5xakM4SVd6ei1lT0RTYjh2bkpmWTFKZy0ySGJ0M3c5VWRpR2xWUHc?oc=5",
-      "date": "Wed, 23 Sep 2026 09:26:53 GMT",
-      "source": "All Israel News",
-      "confidence": "high"
-    },
-    {
-      "entity": "Theo Von",
-      "stance": "",
-      "title": "Theo Von Makes His Gaza Stance Clear After Macklemore Fallout - Yahoo",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNnl3dXVKU2k3czJEVVFQdFNrZzN0aHg1RkVhRG5rbEpVR1lhcEN1YjJsaThVOUdWZGdJYWI5YmRMVlA4S3ZqOHhSVFFVR0lWazZ5QnFQYXZmYXV0Y2VocndRUWg2NFItY1VZQ0NQdDlMUXJkUmQyZW0yVWxSR2ZvQ05QVEFVZUh3aExydGNzZHlJLXZHeEFQTGlYMTg?oc=5",
-      "date": "Wed, 23 Sep 2026 07:00:00 GMT",
-      "source": "Yahoo",
-      "confidence": "high"
-    },
-    {
-      "entity": "Trita Parsi",
-      "stance": "",
-      "title": "“New Low in U.N. History”: Trita Parsi on Trump’s Threat to Annihilate Iran at General Assembly - Democracy Now!",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE92bFJGdE15c0o3WmRncjNRV0h3RkNQYWpDamhQM3dnYkxCT0h4alIwWTQyeGVXTERwdFBFYlVQYTEtWnctRWNYQ2d5ZGlHQy1mczZycFJ2aEkwdWlhbWZOS0hKdU5mUWYwOEJGWnFpdGJSZjNxTGxz?oc=5",
-      "date": "Wed, 23 Sep 2026 07:00:00 GMT",
-      "source": "Democracy Now!",
       "confidence": "high"
     }
   ]

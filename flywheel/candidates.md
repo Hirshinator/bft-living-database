@@ -1,6 +1,6 @@
-# Flywheel candidates — 2026-11-28 20:45 UTC
+# Flywheel candidates — 2026-11-29 21:09 UTC
 
-6 new candidate(s) surfaced from monitored channels, not yet in the database.
+7 new candidate(s) surfaced from monitored channels, not yet in the database.
 Review, verify each on the record, then add. (Once added they drop off automatically.)
 
 ### Dan Schueftan — candidate ALLY (platformed by an ally channel)
@@ -18,6 +18,10 @@ Review, verify each on the record, then add. (Once added they drop off automatic
 
 ### Jasem AlJuraid — candidate ALLY (platformed by an ally channel)
 - [Stand Tall Israel] *We Fled the Muslim Brotherhood. They Followed Us! | Jasem AlJuraid* (2026-11-26) — https://www.youtube.com/shorts/Rg3NRUp_cj4
+
+### Special Briefing — candidate ALLY (platformed by an ally channel)
+- [StandWithUs] *Defense Expert and Political Analyst Yaakov Katz | Special Briefing* (2026-11-29) — https://www.youtube.com/watch?v=J75HvPsX5ok
+- [StandWithUs] *The Pro-Israel Student Whose University Spied on Him & Israel Security Update | Special Briefing* (2026-11-29) — https://www.youtube.com/watch?v=T7wAGAjTfXk
 
 ### This Is EXPLOSIVE — candidate HOSTILE / check orientation (boosted by a hostile channel)
 - [Owen Jones] *BBC Star Exposes Its Gaza Coverage – This Is EXPLOSIVE* (2026-11-23) — https://www.youtube.com/watch?v=lWKQQZSa8vo

@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-28 20:45 UTC",
-  "count": 6,
+  "generated": "2026-11-29 21:09 UTC",
+  "count": 7,
   "candidates": [
     {
       "name": "Dan Schueftan",
@@ -70,6 +70,25 @@
           "title": "We Fled the Muslim Brotherhood. They Followed Us! | Jasem AlJuraid",
           "date": "2026-11-26",
           "link": "https://www.youtube.com/shorts/Rg3NRUp_cj4"
+        }
+      ]
+    },
+    {
+      "name": "Special Briefing",
+      "orientation": "ally",
+      "signal": "candidate ALLY (platformed by an ally channel)",
+      "sources": [
+        {
+          "channel": "StandWithUs",
+          "title": "Defense Expert and Political Analyst Yaakov Katz | Special Briefing",
+          "date": "2026-11-29",
+          "link": "https://www.youtube.com/watch?v=J75HvPsX5ok"
+        },
+        {
+          "channel": "StandWithUs",
+          "title": "The Pro-Israel Student Whose University Spied on Him & Israel Security Update | Special Briefing",
+          "date": "2026-11-29",
+          "link": "https://www.youtube.com/watch?v=T7wAGAjTfXk"
         }
       ]
     },
