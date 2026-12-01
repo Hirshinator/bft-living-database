@@ -1,20 +1,7 @@
 {
-  "generated": "2026-11-29 21:09 UTC",
+  "generated": "2026-12-01 03:33 UTC",
   "count": 7,
   "candidates": [
-    {
-      "name": "Dan Schueftan",
-      "orientation": "ally",
-      "signal": "candidate ALLY (platformed by an ally channel)",
-      "sources": [
-        {
-          "channel": "Stand Tall Israel",
-          "title": "Israeli Professor Makes a TERRIFYING Prediction About Jews in America! | Dan Schueftan",
-          "date": "2026-11-26",
-          "link": "https://www.youtube.com/watch?v=QKUHuH8We5U"
-        }
-      ]
-    },
     {
       "name": "Ex-Muslim Sahil",
       "orientation": "ally",
@@ -70,6 +57,19 @@
           "title": "We Fled the Muslim Brotherhood. They Followed Us! | Jasem AlJuraid",
           "date": "2026-11-26",
           "link": "https://www.youtube.com/shorts/Rg3NRUp_cj4"
+        }
+      ]
+    },
+    {
+      "name": "Nicholas Lissack",
+      "orientation": "ally",
+      "signal": "candidate ALLY (platformed by an ally channel)",
+      "sources": [
+        {
+          "channel": "Stand Tall Israel",
+          "title": "Israel Understands What the West Has Forgotten | Nicholas Lissack",
+          "date": "2026-11-30",
+          "link": "https://www.youtube.com/watch?v=s40z6Hi9JD8"
         }
       ]
     },

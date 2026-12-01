@@ -1,8 +1,8 @@
 {
-  "generated": "2026-11-29 21:13 UTC",
+  "generated": "2026-12-01 03:37 UTC",
   "monitored_total": 1250,
   "swept_this_run": 250,
-  "cursor": 665,
+  "cursor": 915,
   "count": 120,
   "mentions": [
     {
@@ -870,6 +870,24 @@
       "confidence": "high"
     },
     {
+      "entity": "Joe Lonsdale",
+      "stance": "",
+      "title": "Israel has two years to build its own defense neoprimes before US support shifts, say Joe Lonsdale and Yitz Applbaum - Dealroom",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPYUlRSHZxeVVtQW9UNE5GY1N4V294QXFDcmstTk41UjdUM3hLaDlEa2R3enEwQ0Qtb0s5TFprMlU4cGNYRTRMa2pEU0pxZVpFWEZuM0ZjQjBFTVVRbmlfT1BkWHdLVmFaUjNNbTJhZmtiY2YzMHo3ZGlIYmllNFZwMDZVc2JzSjlPMHl3SkQ3R3N2eUk1Y0htNk9jcEpUaFgwZjdfUUxQV1U0M05VNmJDU2VOZERXMDdDTnBGSHdwRndRbHVxWlZrTWV0TnAwaG1wSmk2QnQ0WElrcEUyTmIzalJnRQ?oc=5",
+      "date": "Wed, 25 Nov 2026 08:00:00 GMT",
+      "source": "Dealroom",
+      "confidence": "high"
+    },
+    {
+      "entity": "Jonathan Greenblatt",
+      "stance": "",
+      "title": "🇺🇸 The head of the ADL is accusing Chris Van Hollen’s bid to replace Chuck Schumer as majority leader of being driven by antisemitism. Jonathan Greenblatt argued that Van Hollen’s main case against Schumer is Israel, turning a party leadership fight into a - X",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9rLTA2SnZhRVM2d3pOM25oUFhkNWpvU1JYWm42N1VHcnhaX29tSTc2bHhWVE94SmZXYUkzMXVmcFRwZW5CRjZGbm1KYWpJNnhuYnBXS3owN1YycnBKdGV3QjM1Z090NmMweUswVA?oc=5",
+      "date": "Wed, 25 Nov 2026 04:37:42 GMT",
+      "source": "X",
+      "confidence": "high"
+    },
+    {
       "entity": "Mike Huckabee",
       "stance": "",
       "title": "Huckabee Casts Doubt on Trump’s Pledge to End Military Aid to Israel This Year - Politics Today",
@@ -1065,24 +1083,6 @@
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQell1dW5nWmIxZGpTNTZSZEhDTlhaYUg5eGx1LWV1bGJIUlJnQVIxY2tzR3pDVDN3SlF1SkZja3J3TFNzeUNTeUxUaktMT2dNSlUwMEI0VG1qVzF6ZGFhb0t6MkowMUxtLU1oNlRRM3habTJnYzR5X05DTWd5U2h4QnFSQ3NPOFRlNF9BT0J6dlVacUpLdldkSko4NmxNNmhmLWc2WXB1b1JZczA?oc=5",
       "date": "Wed, 23 Sep 2026 13:44:44 GMT",
       "source": "C-SPAN",
-      "confidence": "high"
-    },
-    {
-      "entity": "Mark Kelly",
-      "stance": "",
-      "title": "Sen. Mark Kelly (D-AZ) Speaks to Reporters on Iran War - C-SPAN",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTlQ4TDQ4VlBXeTFKMjIwazdodC03YzhrOFlBdFVyQmZjTFRLV2JvckdLMXVCblRvb2E4a2UycWdnOUZWWlllcTFmY0xFOVJ2RWNiNG1yaUVYWGcyaDNDd2w3a01WVFdzU1lObE45RFhFS29yd3lod2JoaEZBbUFheFpPNUdTM0ZyQWthbXdRdmxmTGlGUVVLYnpXVENaYlRZYUtnMWhXbGY?oc=5",
-      "date": "Wed, 23 Sep 2026 13:25:14 GMT",
-      "source": "C-SPAN",
-      "confidence": "high"
-    },
-    {
-      "entity": "All Israel News",
-      "stance": "",
-      "title": "Jewish life in Germany is ‘no longer safe,’ chancellor warns as far-left takes power in Berlin after ‘election intifada’ - All Israel News",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOYWlIQW1oczZYME9FTG9YRkZkeHJUMjVFLVVzR3FpTGdqaGYyeWstanlJWEEyUU90alF2aDlsQ09acm43SDZ3Q1BTV29lOGxpMDJBU2FicU5YUEsxY1IzZE1tYmcxQUlSV2pGdVRoSVhiM2Z3OGhzNlc0WENIZnlMYzc3NTV5dExrVHBsRFhRLWlPbnNkWHBJNmg0MWpXWE5aM3M1aE4yZk1qN1djaDBiZmE0VE94X3Q1Z2c2TERwYk1INHR6RnBBMndaRzUyWEEyV3Q0dTR3djI?oc=5",
-      "date": "Wed, 23 Sep 2026 10:49:11 GMT",
-      "source": "All Israel News",
       "confidence": "high"
     }
   ]
