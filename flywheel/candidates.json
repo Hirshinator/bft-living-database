@@ -1,33 +1,7 @@
 {
-  "generated": "2026-12-01 03:33 UTC",
-  "count": 7,
+  "generated": "2026-12-02 11:34 UTC",
+  "count": 6,
   "candidates": [
-    {
-      "name": "Ex-Muslim Sahil",
-      "orientation": "ally",
-      "signal": "candidate ALLY (platformed by an ally channel)",
-      "sources": [
-        {
-          "channel": "Stand Tall Israel",
-          "title": "He Warned Me THIS Would Happen... | Ex-Muslim Sahil",
-          "date": "2026-11-27",
-          "link": "https://www.youtube.com/watch?v=MVs0Ig9odi8"
-        }
-      ]
-    },
-    {
-      "name": "Gunn Gook LIVE",
-      "orientation": "ally",
-      "signal": "candidate ALLY (platformed by an ally channel)",
-      "sources": [
-        {
-          "channel": "Stand Tall Israel",
-          "title": "He Stood ALONE in South Korea to Defend Israel | Gunn Gook LIVE",
-          "date": "2026-11-27",
-          "link": "https://www.youtube.com/watch?v=c5N6DHyi7Ug"
-        }
-      ]
-    },
     {
       "name": "Israel Friends",
       "orientation": "ally",
@@ -48,15 +22,15 @@
       ]
     },
     {
-      "name": "Jasem AlJuraid",
+      "name": "Justin Leopold Cohen",
       "orientation": "ally",
       "signal": "candidate ALLY (platformed by an ally channel)",
       "sources": [
         {
           "channel": "Stand Tall Israel",
-          "title": "We Fled the Muslim Brotherhood. They Followed Us! | Jasem AlJuraid",
-          "date": "2026-11-26",
-          "link": "https://www.youtube.com/shorts/Rg3NRUp_cj4"
+          "title": "What Happens If America Stops Funding Israel? | Justin Leopold Cohen",
+          "date": "2026-12-01",
+          "link": "https://www.youtube.com/watch?v=9ZFm5_yMxd8"
         }
       ]
     },
@@ -68,8 +42,21 @@
         {
           "channel": "Stand Tall Israel",
           "title": "Israel Understands What the West Has Forgotten | Nicholas Lissack",
-          "date": "2026-11-30",
+          "date": "2026-12-01",
           "link": "https://www.youtube.com/watch?v=s40z6Hi9JD8"
+        }
+      ]
+    },
+    {
+      "name": "Pastor Michael Clary",
+      "orientation": "ally",
+      "signal": "candidate ALLY (platformed by an ally channel)",
+      "sources": [
+        {
+          "channel": "Stand Tall Israel",
+          "title": "Has Christianity Become Too Weak to Defend the West? | Pastor Michael Clary",
+          "date": "2026-12-02",
+          "link": "https://www.youtube.com/watch?v=f0ydJ8ACzao"
         }
       ]
     },

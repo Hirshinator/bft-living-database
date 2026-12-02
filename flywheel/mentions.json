@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-01 03:37 UTC",
+  "generated": "2026-12-02 11:38 UTC",
   "monitored_total": 1250,
   "swept_this_run": 250,
-  "cursor": 915,
+  "cursor": 1165,
   "count": 120,
   "mentions": [
     {
@@ -717,6 +717,15 @@
       "confidence": "high"
     },
     {
+      "entity": "Steny Hoyer",
+      "stance": "",
+      "title": "Steny Hoyer, Haim Saban, Mike Evans among 9 figures to be honored by Israel - Jewish Telegraphic Agency",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTUFRX3dTTTUtNzg3THIwSVoxbjN6Sy01Sko0NGRDUjRtNVpIZ3MzeGJ2V1h0MWdzdGFFUUxRZmhEeWZzaEhzd1ZJalRRblBVVUQwbHNiM1hNeUM2b3pBbmVWa2ltRjMwWjQ0TU5QMEozVHROX2hpb2RFMG43NkEtVzF1NC1jLUFlRGZ2dmdYMnByWHJabV9NYnNTUWxEc2tpbkhjRHc0UTcyYTZiaTk2LQ?oc=5",
+      "date": "Wed, 25 Nov 2026 20:20:06 GMT",
+      "source": "Jewish Telegraphic Agency",
+      "confidence": "high"
+    },
+    {
       "entity": "Josh Shapiro",
       "stance": "",
       "title": "Josh Shapiro, set to run in 2028, slams ‘failed’ Netanyahu, says Biden didn’t check Israel enough - The Times of Israel",
@@ -753,8 +762,8 @@
       "confidence": "high"
     },
     {
-      "entity": "Amjad Masad",
-      "stance": "",
+      "entity": "Replit",
+      "stance": "hostile",
       "title": "Palestinian-Jordanian-American CEO of Replit Amjad Masad Welcomes Jensen Huang’s Return to NVIDIA - lovin.co",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNLU1WdTZYV2JqZDkyTTVURHJBOW56cEJWa0JFeEp0VGhzQlEwdHRUR3lvVUZENHA3Z0tqNE9OSHQ5ZkI1dFFaSlBWUEg4aklsQTBWckd3UXpQRHNPRVJqMVp3NFlMU09CM0Y5SURtMk9vV1JaS2FmN0JqZnczVkJ6MU5peHY4N2lzcXFnSms3ZVJNeVV6N0xzYkNRRFBlWm5SbWFPZVg0UUstblI2MnI3RmVsUHlQNlRnMlFXVlItbVVLd01sU3Br?oc=5",
       "date": "Wed, 25 Nov 2026 16:41:23 GMT",
@@ -762,8 +771,8 @@
       "confidence": "high"
     },
     {
-      "entity": "Replit",
-      "stance": "hostile",
+      "entity": "Amjad Masad",
+      "stance": "",
       "title": "Palestinian-Jordanian-American CEO of Replit Amjad Masad Welcomes Jensen Huang’s Return to NVIDIA - lovin.co",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNLU1WdTZYV2JqZDkyTTVURHJBOW56cEJWa0JFeEp0VGhzQlEwdHRUR3lvVUZENHA3Z0tqNE9OSHQ5ZkI1dFFaSlBWUEg4aklsQTBWckd3UXpQRHNPRVJqMVp3NFlMU09CM0Y5SURtMk9vV1JaS2FmN0JqZnczVkJ6MU5peHY4N2lzcXFnSms3ZVJNeVV6N0xzYkNRRFBlWm5SbWFPZVg0UUstblI2MnI3RmVsUHlQNlRnMlFXVlItbVVLd01sU3Br?oc=5",
       "date": "Wed, 25 Nov 2026 16:41:23 GMT",
@@ -1074,15 +1083,6 @@
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQell1dW5nWmIxZGpTNTZSZEhDTlhaYUg5eGx1LWV1bGJIUlJnQVIxY2tzR3pDVDN3SlF1SkZja3J3TFNzeUNTeUxUaktMT2dNSlUwMEI0VG1qVzF6ZGFhb0t6MkowMUxtLU1oNlRRM3habTJnYzR5X05DTWd5U2h4QnFSQ3NPOFRlNF9BT0J6dlVacUpLdldkSko4NmxNNmhmLWc2WXB1b1JZczA?oc=5",
       "date": "Wed, 23 Sep 2026 13:44:44 GMT",
       "source": "c-span.org",
-      "confidence": "high"
-    },
-    {
-      "entity": "Eric Schmitt",
-      "stance": "",
-      "title": "Sen. Eric Schmitt (R-MO) Speaks to Reporters on Iran War - C-SPAN",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQell1dW5nWmIxZGpTNTZSZEhDTlhaYUg5eGx1LWV1bGJIUlJnQVIxY2tzR3pDVDN3SlF1SkZja3J3TFNzeUNTeUxUaktMT2dNSlUwMEI0VG1qVzF6ZGFhb0t6MkowMUxtLU1oNlRRM3habTJnYzR5X05DTWd5U2h4QnFSQ3NPOFRlNF9BT0J6dlVacUpLdldkSko4NmxNNmhmLWc2WXB1b1JZczA?oc=5",
-      "date": "Wed, 23 Sep 2026 13:44:44 GMT",
-      "source": "C-SPAN",
       "confidence": "high"
     }
   ]
