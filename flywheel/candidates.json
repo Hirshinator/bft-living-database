@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-02 11:34 UTC",
-  "count": 6,
+  "generated": "2026-12-03 15:36 UTC",
+  "count": 8,
   "candidates": [
     {
       "name": "Israel Friends",
@@ -22,6 +22,19 @@
       ]
     },
     {
+      "name": "Jasem Al Juraid",
+      "orientation": "ally",
+      "signal": "candidate ALLY (platformed by an ally channel)",
+      "sources": [
+        {
+          "channel": "Stand Tall Israel",
+          "title": "Why Is Al Jazeera Different in Arabic and English? | Jasem Al Juraid",
+          "date": "2026-12-02",
+          "link": "https://www.youtube.com/shorts/UtXo60vVC7Y"
+        }
+      ]
+    },
+    {
       "name": "Justin Leopold Cohen",
       "orientation": "ally",
       "signal": "candidate ALLY (platformed by an ally channel)",
@@ -31,6 +44,19 @@
           "title": "What Happens If America Stops Funding Israel? | Justin Leopold Cohen",
           "date": "2026-12-01",
           "link": "https://www.youtube.com/watch?v=9ZFm5_yMxd8"
+        }
+      ]
+    },
+    {
+      "name": "Luis Har LIVE",
+      "orientation": "ally",
+      "signal": "candidate ALLY (platformed by an ally channel)",
+      "sources": [
+        {
+          "channel": "Stand Tall Israel",
+          "title": "Hamas Held Him for 129 Days. Then Israel Came for Him. | Luis Har LIVE",
+          "date": "2026-12-03",
+          "link": "https://www.youtube.com/watch?v=0bn9wF9RZv8"
         }
       ]
     },
@@ -61,21 +87,15 @@
       ]
     },
     {
-      "name": "Special Briefing",
-      "orientation": "ally",
-      "signal": "candidate ALLY (platformed by an ally channel)",
+      "name": "Professor Jiang",
+      "orientation": "hostile",
+      "signal": "candidate HOSTILE / check orientation (boosted by a hostile channel)",
       "sources": [
         {
-          "channel": "StandWithUs",
-          "title": "Defense Expert and Political Analyst Yaakov Katz | Special Briefing",
-          "date": "2026-11-29",
-          "link": "https://www.youtube.com/watch?v=J75HvPsX5ok"
-        },
-        {
-          "channel": "StandWithUs",
-          "title": "The Pro-Israel Student Whose University Spied on Him & Israel Security Update | Special Briefing",
-          "date": "2026-11-29",
-          "link": "https://www.youtube.com/watch?v=T7wAGAjTfXk"
+          "channel": "The Jimmy Dore Show",
+          "title": "The Government Is Planning a “Digital 9/11” to Push Control Grid – Professor Jiang",
+          "date": "2026-12-02",
+          "link": "https://www.youtube.com/watch?v=zjOTgfxaa-8"
         }
       ]
     },
