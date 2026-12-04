@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-03 15:40 UTC",
+  "generated": "2026-12-04 21:26 UTC",
   "monitored_total": 1250,
   "swept_this_run": 250,
-  "cursor": 165,
+  "cursor": 415,
   "count": 120,
   "mentions": [
     {
@@ -915,15 +915,6 @@
       "confidence": "high"
     },
     {
-      "entity": "Noah Rothman",
-      "stance": "pro",
-      "title": "Watch: Noah Rothman and Scott Horton Debate the Necessity of the Iran War - National Review",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPemk3bWd3TjdlbDFXbFN5SUVLMTRmTTZ1U3Q1bGQ5Smt3TFFzenFjLUlCeHZzV1ltX25jV0dLS1VoUDlqV0x5T1dtYnZLc2l6VEk1VkFYSTVWanNldm91ZVhfNE52SmlONEhyRU1IVG1DZXVNZHFLNTk5ZXhTUXAybzhqNGoxVkppUTlqUG1XY2VQWG9ZZDhrU3N5OEY4WWZFNU9JMHpUT05nTVNXLW00?oc=5",
-      "date": "Wed, 25 Nov 2026 03:16:27 GMT",
-      "source": "National Review",
-      "confidence": "high"
-    },
-    {
       "entity": "National Review",
       "stance": "",
       "title": "Watch: Noah Rothman and Scott Horton Debate the Necessity of the Iran War - National Review",
@@ -1083,6 +1074,15 @@
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZk4zUUttR2s1YjFpajUwV1dPOE81MGM1TTNVeEpsd1BUMU5IQ0ZGczNFWnF1ZjdqX05tS3VmZTN3VHFUQnRLdWtJZG1TVmw3M1dQT2NMQnVJWVRxQVVjRVNKaThMcUJHelV3MjJmeXRnYi1UNE9send4aG44b3Bjc2NoMXVSVkdIbnIyQmVLM0Zwa0U2UzYyOGZtd2JZdEpPOHJtV2hJN0pfWGFJY0ozWDhzdWNGbXBKQjNNaQ?oc=5",
       "date": "Wed, 23 Sep 2026 14:13:56 GMT",
       "source": "CAIR",
+      "confidence": "high"
+    },
+    {
+      "entity": "Rabbi Tovia Singer",
+      "stance": "pro",
+      "title": "Israel's missionary problem a 'stage four cancer,' counter-missionary rabbi Tovia Singer says - The Jerusalem Post",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8wY05UVmV3RS0tX092ZVRkMTRNYWg3d2pJSTEzNWo2SXlLejdUQkthT1lZRjNIRDRVZVRfNWRMQ0JNWUhlU1EteXpiM0pnclZZQmM2N1Q1dw?oc=5",
+      "date": "Wed, 18 Nov 2026 08:00:00 GMT",
+      "source": "The Jerusalem Post",
       "confidence": "high"
     }
   ]

@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-03 15:36 UTC",
-  "count": 8,
+  "generated": "2026-12-04 21:22 UTC",
+  "count": 6,
   "candidates": [
     {
       "name": "Israel Friends",
@@ -35,19 +35,6 @@
       ]
     },
     {
-      "name": "Justin Leopold Cohen",
-      "orientation": "ally",
-      "signal": "candidate ALLY (platformed by an ally channel)",
-      "sources": [
-        {
-          "channel": "Stand Tall Israel",
-          "title": "What Happens If America Stops Funding Israel? | Justin Leopold Cohen",
-          "date": "2026-12-01",
-          "link": "https://www.youtube.com/watch?v=9ZFm5_yMxd8"
-        }
-      ]
-    },
-    {
       "name": "Luis Har LIVE",
       "orientation": "ally",
       "signal": "candidate ALLY (platformed by an ally channel)",
@@ -61,15 +48,15 @@
       ]
     },
     {
-      "name": "Nicholas Lissack",
+      "name": "Mudar Zahran",
       "orientation": "ally",
       "signal": "candidate ALLY (platformed by an ally channel)",
       "sources": [
         {
           "channel": "Stand Tall Israel",
-          "title": "Israel Understands What the West Has Forgotten | Nicholas Lissack",
-          "date": "2026-12-01",
-          "link": "https://www.youtube.com/watch?v=s40z6Hi9JD8"
+          "title": "A Palestinian Muslim Reveals His JEWISH Roots | Mudar Zahran",
+          "date": "2026-12-03",
+          "link": "https://www.youtube.com/watch?v=tM-8NoKKmgc"
         }
       ]
     },
@@ -78,6 +65,12 @@
       "orientation": "ally",
       "signal": "candidate ALLY (platformed by an ally channel)",
       "sources": [
+        {
+          "channel": "Stand Tall Israel",
+          "title": "Is The West TOO WEAK to Confront Islam? | Pastor Michael Clary",
+          "date": "2026-12-04",
+          "link": "https://www.youtube.com/watch?v=-Mg9F8dmYQA"
+        },
         {
           "channel": "Stand Tall Israel",
           "title": "Has Christianity Become Too Weak to Defend the West? | Pastor Michael Clary",
@@ -96,19 +89,6 @@
           "title": "The Government Is Planning a “Digital 9/11” to Push Control Grid – Professor Jiang",
           "date": "2026-12-02",
           "link": "https://www.youtube.com/watch?v=zjOTgfxaa-8"
-        }
-      ]
-    },
-    {
-      "name": "This Is EXPLOSIVE",
-      "orientation": "hostile",
-      "signal": "candidate HOSTILE / check orientation (boosted by a hostile channel)",
-      "sources": [
-        {
-          "channel": "Owen Jones",
-          "title": "BBC Star Exposes Its Gaza Coverage – This Is EXPLOSIVE",
-          "date": "2026-11-23",
-          "link": "https://www.youtube.com/watch?v=lWKQQZSa8vo"
         }
       ]
     }
