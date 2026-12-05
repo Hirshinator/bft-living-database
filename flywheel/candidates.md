@@ -1,4 +1,4 @@
-# Flywheel candidates — 2026-12-04 21:22 UTC
+# Flywheel candidates — 2026-12-05 21:08 UTC
 
 6 new candidate(s) surfaced from monitored channels, not yet in the database.
 Review, verify each on the record, then add. (Once added they drop off automatically.)
@@ -18,7 +18,6 @@ Review, verify each on the record, then add. (Once added they drop off automatic
 
 ### Pastor Michael Clary — candidate ALLY (platformed by an ally channel)
 - [Stand Tall Israel] *Is The West TOO WEAK to Confront Islam? | Pastor Michael Clary* (2026-12-04) — https://www.youtube.com/watch?v=-Mg9F8dmYQA
-- [Stand Tall Israel] *Has Christianity Become Too Weak to Defend the West? | Pastor Michael Clary* (2026-12-02) — https://www.youtube.com/watch?v=f0ydJ8ACzao
 
 ### Professor Jiang — candidate HOSTILE / check orientation (boosted by a hostile channel)
 - [The Jimmy Dore Show] *The Government Is Planning a “Digital 9/11” to Push Control Grid – Professor Jiang* (2026-12-02) — https://www.youtube.com/watch?v=zjOTgfxaa-8

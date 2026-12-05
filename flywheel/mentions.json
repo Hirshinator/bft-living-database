@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-04 21:26 UTC",
+  "generated": "2026-12-05 21:12 UTC",
   "monitored_total": 1250,
   "swept_this_run": 250,
-  "cursor": 415,
+  "cursor": 665,
   "count": 120,
   "mentions": [
     {
@@ -735,15 +735,6 @@
       "confidence": "high"
     },
     {
-      "entity": "Cenk Uygur",
-      "stance": "",
-      "title": "Cenk Uygur blames Israel for Jensen Huang debacle — what?!? - The Hill",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNczhIcl9WQW1WV0NaMEZqVVd5U1JqQWY0QjZpZ25QenFQQVFJcU9QcFl2eHdzQm1mME54T08yQ1FucG1sY1hrajZhWjctWTBQUFpTYnBiOXlIR210dU9KNktmVE4yVlRMNlotSVpObTNvNE5tRTRDQ2tiTWR6akFDWG9USVpUb1XSAYwBQVVfeXFMTlRBdkNtNFRrX2thd2dZaXJINlBGS0xqTGVHSWpkTUpvdEd1LTdSbXlVcUlIdHVzeHA4X21sWGM3aE5CX2hoZ295UF9VT3NWN2R2VTBfQ2JvTHJKZmRhNFZSZV9DXzhiTlVmMElaRTVteDIwUUdhek5lay14NVBYNk1qb2FYX216Y2M4dXA?oc=5",
-      "date": "Wed, 25 Nov 2026 17:28:00 GMT",
-      "source": "The Hill",
-      "confidence": "high"
-    },
-    {
       "entity": "Mike Evans",
       "stance": "",
       "title": "Mike Evans set to become first evangelical Christian to receive Israel’s Presidential Medal of Honor - Ynetnews",
@@ -885,6 +876,24 @@
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE94MzJvTW9MZGdiNE5UMzdFWU42VXFtaWg0eXpJRGJUZzNmWkk1aU5uSGZ3M2trRDd6TDZUWDh4Vmkzdm9XNXlUQUlkQWFlQzczNEZyb24xeHQtQjJLWUNES1dmelpHanNRZVloQUNXQndQZkc4aGw4b2M0eTJHbGM?oc=5",
       "date": "Wed, 25 Nov 2026 10:51:59 GMT",
       "source": "The Forward",
+      "confidence": "high"
+    },
+    {
+      "entity": "Cenk Uygur",
+      "stance": "",
+      "title": "Cenk Uygur blames Israel for Jensen Huang debacle — what?!? - The Hill",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNczhIcl9WQW1WV0NaMEZqVVd5U1JqQWY0QjZpZ25QenFQQVFJcU9QcFl2eHdzQm1mME54T08yQ1FucG1sY1hrajZhWjctWTBQUFpTYnBiOXlIR210dU9KNktmVE4yVlRMNlotSVpObTNvNE5tRTRDQ2tiTWR6akFDWG9USVpUb1XSAYwBQVVfeXFMTlRBdkNtNFRrX2thd2dZaXJINlBGS0xqTGVHSWpkTUpvdEd1LTdSbXlVcUlIdHVzeHA4X21sWGM3aE5CX2hoZ295UF9VT3NWN2R2VTBfQ2JvTHJKZmRhNFZSZV9DXzhiTlVmMElaRTVteDIwUUdhek5lay14NVBYNk1qb2FYX216Y2M4dXA?oc=5",
+      "date": "Wed, 25 Nov 2026 08:00:00 GMT",
+      "source": "The Hill",
+      "confidence": "high"
+    },
+    {
+      "entity": "Debra Messing",
+      "stance": "",
+      "title": "Messing recalls being called ‘kike’ in school - Cleveland Jewish News",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOYURRcjZqeVFMcHJTRC05TmJZNldoZTJ6WVZzVW1VUnA2OE1Cd2RybDUzNmpqU2I4cVFzajBTVTRudXNlVzd6T0pkM2JFSnhabVJKTFM4RHpCYXZEVVhTRm5jUHdIaUduME9xY2tGNHZIa1dCNFBRQ0NEQk5UeWgwV0dOYkRaTS0tcFY2X1hka09Kcng0b3lJMmc4blNmc09JYzFzd0tCenBreFU1dEtGTl9MMmt1Zk56d0Y5VXV0OTlyWkdUcTZyb0lodHcwS3lrX2R0TGM4SzJPdkNhbmfSAeMBQVVfeXFMUDBBUkdjR2tCZVVXTE1jbno1MUswaEtBOXNtMjBIV1MwSERGc3YxMXJZQURuX0hrRnM0Y0ptbWxqVU1wT0pRbVV6TDR1dzNVWUFHc0U3VWZkT2xJTERvd0UyOVV2Tkx5czQ1ZVNLbHFjaGttSUJ1LXAwTHhiSms0TkQ5ZnRSWHRoaDA0aWhRb3Z1RENUWFdWTjlQZ1N4eGxhSGllMXZoWWVqLUNQVGtVY2Z4TlJ3aHVRRVNLbFgxcm9uRFpHU0owWnJXbldzSVJ4b1FiRkY5RDdaOGktWnNGdjg0TGs?oc=5",
+      "date": "Wed, 25 Nov 2026 08:00:00 GMT",
+      "source": "Cleveland Jewish News",
       "confidence": "high"
     },
     {
@@ -1074,15 +1083,6 @@
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZk4zUUttR2s1YjFpajUwV1dPOE81MGM1TTNVeEpsd1BUMU5IQ0ZGczNFWnF1ZjdqX05tS3VmZTN3VHFUQnRLdWtJZG1TVmw3M1dQT2NMQnVJWVRxQVVjRVNKaThMcUJHelV3MjJmeXRnYi1UNE9send4aG44b3Bjc2NoMXVSVkdIbnIyQmVLM0Zwa0U2UzYyOGZtd2JZdEpPOHJtV2hJN0pfWGFJY0ozWDhzdWNGbXBKQjNNaQ?oc=5",
       "date": "Wed, 23 Sep 2026 14:13:56 GMT",
       "source": "CAIR",
-      "confidence": "high"
-    },
-    {
-      "entity": "Rabbi Tovia Singer",
-      "stance": "pro",
-      "title": "Israel's missionary problem a 'stage four cancer,' counter-missionary rabbi Tovia Singer says - The Jerusalem Post",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8wY05UVmV3RS0tX092ZVRkMTRNYWg3d2pJSTEzNWo2SXlLejdUQkthT1lZRjNIRDRVZVRfNWRMQ0JNWUhlU1EteXpiM0pnclZZQmM2N1Q1dw?oc=5",
-      "date": "Wed, 18 Nov 2026 08:00:00 GMT",
-      "source": "The Jerusalem Post",
       "confidence": "high"
     }
   ]
