@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05 21:08 UTC",
+  "generated": "2026-12-06 21:04 UTC",
   "count": 6,
   "candidates": [
     {
@@ -31,6 +31,19 @@
           "title": "Why Is Al Jazeera Different in Arabic and English? | Jasem Al Juraid",
           "date": "2026-12-02",
           "link": "https://www.youtube.com/shorts/UtXo60vVC7Y"
+        }
+      ]
+    },
+    {
+      "name": "Luis Har",
+      "orientation": "ally",
+      "signal": "candidate ALLY (platformed by an ally channel)",
+      "sources": [
+        {
+          "channel": "Stand Tall Israel",
+          "title": "Hamas Told Him Nobody Was Coming. Then the Door Opened. | Luis Har",
+          "date": "2026-12-06",
+          "link": "https://www.youtube.com/watch?v=QpGZZjkGXTg"
         }
       ]
     },
@@ -70,19 +83,6 @@
           "title": "Is The West TOO WEAK to Confront Islam? | Pastor Michael Clary",
           "date": "2026-12-04",
           "link": "https://www.youtube.com/watch?v=-Mg9F8dmYQA"
-        }
-      ]
-    },
-    {
-      "name": "Professor Jiang",
-      "orientation": "hostile",
-      "signal": "candidate HOSTILE / check orientation (boosted by a hostile channel)",
-      "sources": [
-        {
-          "channel": "The Jimmy Dore Show",
-          "title": "The Government Is Planning a “Digital 9/11” to Push Control Grid – Professor Jiang",
-          "date": "2026-12-02",
-          "link": "https://www.youtube.com/watch?v=zjOTgfxaa-8"
         }
       ]
     }

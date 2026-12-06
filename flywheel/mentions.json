@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-05 21:12 UTC",
+  "generated": "2026-12-06 21:08 UTC",
   "monitored_total": 1250,
   "swept_this_run": 250,
-  "cursor": 665,
+  "cursor": 915,
   "count": 120,
   "mentions": [
     {
@@ -726,15 +726,6 @@
       "confidence": "high"
     },
     {
-      "entity": "Josh Shapiro",
-      "stance": "",
-      "title": "Josh Shapiro, set to run in 2028, slams ‘failed’ Netanyahu, says Biden didn’t check Israel enough - The Times of Israel",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaFYtR2ZXbDB6VGRoem4wc0VhbC1Cb1BGaGY0LXBGT3p4TGx2RU14TmlnN012YzJteDRsdE9FQ0cydndoTWtsLTVlZ1dVYjNzYkpkWFRsLThrazVzd2FtczJSY01SR0Y4Vi03N015ZnFMbFNiVk9oNnp2bjB6SGxUVm5LYTFMZE0yZ1hmakJSREZtU2J0b21ic3JheFJxemQ1T082VE1tX2trMGpTdFBjcEY2VUd2djNTTF9KVFZua9IBxAFBVV95cUxQM3lkOGppbEtoam9Ccnd0UmUtbkM2NXZKdExzRzgyN3F1QTdZTEJqa081QWU1X3BVbXFrVVN1M1VFRVNjc0JLSFplU05Pb3lTWGY1Tmdoa3N0T01OS1VWUm10LVdCTERVY2liaFdyZDJuZHB3VWIyN1FHRXU3ZGEyd0UwWmRzU2ptNHpuN0hwRy1Ia1lTcl81TjdZZDVxNk5mVjJNQXpDdkFyNFlrbnFyX1lxNURzLXBxRnZTZU5wRFVQVWxx?oc=5",
-      "date": "Wed, 25 Nov 2026 18:52:03 GMT",
-      "source": "The Times of Israel",
-      "confidence": "high"
-    },
-    {
       "entity": "Mike Evans",
       "stance": "",
       "title": "Mike Evans set to become first evangelical Christian to receive Israel’s Presidential Medal of Honor - Ynetnews",
@@ -874,8 +865,17 @@
       "stance": "",
       "title": "The rise of Ossoff and Rubio means Jewish voters may get the 2028 presidential candidates they want - The Forward",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE94MzJvTW9MZGdiNE5UMzdFWU42VXFtaWg0eXpJRGJUZzNmWkk1aU5uSGZ3M2trRDd6TDZUWDh4Vmkzdm9XNXlUQUlkQWFlQzczNEZyb24xeHQtQjJLWUNES1dmelpHanNRZVloQUNXQndQZkc4aGw4b2M0eTJHbGM?oc=5",
-      "date": "Wed, 25 Nov 2026 10:51:59 GMT",
+      "date": "Wed, 25 Nov 2026 08:00:00 GMT",
       "source": "The Forward",
+      "confidence": "high"
+    },
+    {
+      "entity": "Josh Shapiro",
+      "stance": "",
+      "title": "Josh Shapiro, set to run in 2028, slams ‘failed’ Netanyahu, says Biden didn’t check Israel enough - The Times of Israel",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaFYtR2ZXbDB6VGRoem4wc0VhbC1Cb1BGaGY0LXBGT3p4TGx2RU14TmlnN012YzJteDRsdE9FQ0cydndoTWtsLTVlZ1dVYjNzYkpkWFRsLThrazVzd2FtczJSY01SR0Y4Vi03N015ZnFMbFNiVk9oNnp2bjB6SGxUVm5LYTFMZE0yZ1hmakJSREZtU2J0b21ic3JheFJxemQ1T082VE1tX2trMGpTdFBjcEY2VUd2djNTTF9KVFZua9IBxAFBVV95cUxQM3lkOGppbEtoam9Ccnd0UmUtbkM2NXZKdExzRzgyN3F1QTdZTEJqa081QWU1X3BVbXFrVVN1M1VFRVNjc0JLSFplU05Pb3lTWGY1Tmdoa3N0T01OS1VWUm10LVdCTERVY2liaFdyZDJuZHB3VWIyN1FHRXU3ZGEyd0UwWmRzU2ptNHpuN0hwRy1Ia1lTcl81TjdZZDVxNk5mVjJNQXpDdkFyNFlrbnFyX1lxNURzLXBxRnZTZU5wRFVQVWxx?oc=5",
+      "date": "Wed, 25 Nov 2026 08:00:00 GMT",
+      "source": "The Times of Israel",
       "confidence": "high"
     },
     {
@@ -894,15 +894,6 @@
       "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOYURRcjZqeVFMcHJTRC05TmJZNldoZTJ6WVZzVW1VUnA2OE1Cd2RybDUzNmpqU2I4cVFzajBTVTRudXNlVzd6T0pkM2JFSnhabVJKTFM4RHpCYXZEVVhTRm5jUHdIaUduME9xY2tGNHZIa1dCNFBRQ0NEQk5UeWgwV0dOYkRaTS0tcFY2X1hka09Kcng0b3lJMmc4blNmc09JYzFzd0tCenBreFU1dEtGTl9MMmt1Zk56d0Y5VXV0OTlyWkdUcTZyb0lodHcwS3lrX2R0TGM4SzJPdkNhbmfSAeMBQVVfeXFMUDBBUkdjR2tCZVVXTE1jbno1MUswaEtBOXNtMjBIV1MwSERGc3YxMXJZQURuX0hrRnM0Y0ptbWxqVU1wT0pRbVV6TDR1dzNVWUFHc0U3VWZkT2xJTERvd0UyOVV2Tkx5czQ1ZVNLbHFjaGttSUJ1LXAwTHhiSms0TkQ5ZnRSWHRoaDA0aWhRb3Z1RENUWFdWTjlQZ1N4eGxhSGllMXZoWWVqLUNQVGtVY2Z4TlJ3aHVRRVNLbFgxcm9uRFpHU0owWnJXbldzSVJ4b1FiRkY5RDdaOGktWnNGdjg0TGs?oc=5",
       "date": "Wed, 25 Nov 2026 08:00:00 GMT",
       "source": "Cleveland Jewish News",
-      "confidence": "high"
-    },
-    {
-      "entity": "Joe Lonsdale",
-      "stance": "",
-      "title": "Israel has two years to build its own defense neoprimes before US support shifts, say Joe Lonsdale and Yitz Applbaum - Dealroom",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPYUlRSHZxeVVtQW9UNE5GY1N4V294QXFDcmstTk41UjdUM3hLaDlEa2R3enEwQ0Qtb0s5TFprMlU4cGNYRTRMa2pEU0pxZVpFWEZuM0ZjQjBFTVVRbmlfT1BkWHdLVmFaUjNNbTJhZmtiY2YzMHo3ZGlIYmllNFZwMDZVc2JzSjlPMHl3SkQ3R3N2eUk1Y0htNk9jcEpUaFgwZjdfUUxQV1U0M05VNmJDU2VOZERXMDdDTnBGSHdwRndRbHVxWlZrTWV0TnAwaG1wSmk2QnQ0WElrcEUyTmIzalJnRQ?oc=5",
-      "date": "Wed, 25 Nov 2026 08:00:00 GMT",
-      "source": "Dealroom",
       "confidence": "high"
     },
     {
@@ -939,15 +930,6 @@
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPazNVSUxPbUpvX25VdktNYnBSNmM2Y2lwZTdqcVFQampWdmtfLXFpUlZySlJxa284NUpuaGZJbXYwWDRLNUVia2RfaW5CM2hObUNhR2NVZXB4X2dVMWhRQng4X3ZPOFZDYU1teDJNeWJtZW9lOFZsZVpzU1B4R2MtNjJTQzNzX1Zqb0x3TUpjVW8?oc=5",
       "date": "Wed, 25 Nov 2026 02:40:28 GMT",
       "source": "Traders Union",
-      "confidence": "high"
-    },
-    {
-      "entity": "Josh Shapiro",
-      "stance": "",
-      "title": "Shapiro Accuses Biden of Not Doing Enough to Rein In Netanyahu - WSJ",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQ3BaYmxXQ2RhWkNQaXNSUDU3ak1zYlJ4bzNWNk85Szlsc0J5VW1PcVRDN0k5aERSVG5PYjJGQjRnZm4zbTBvX2cwU2k4YXhlN1B0RlRZczcwR25WUnd5VjV3Y2xBR2lnOEVMSDEwQnRVbTg2a3djeHEyQmlQdHBSSEJ4Si14UmRpSkRyZ2x2WjNMSGNydzdseFB2UjVjdkNqOVoyaGV5RkgtaTA?oc=5",
-      "date": "Wed, 25 Nov 2026 02:00:00 GMT",
-      "source": "WSJ",
       "confidence": "high"
     },
     {
@@ -1083,6 +1065,24 @@
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZk4zUUttR2s1YjFpajUwV1dPOE81MGM1TTNVeEpsd1BUMU5IQ0ZGczNFWnF1ZjdqX05tS3VmZTN3VHFUQnRLdWtJZG1TVmw3M1dQT2NMQnVJWVRxQVVjRVNKaThMcUJHelV3MjJmeXRnYi1UNE9send4aG44b3Bjc2NoMXVSVkdIbnIyQmVLM0Zwa0U2UzYyOGZtd2JZdEpPOHJtV2hJN0pfWGFJY0ozWDhzdWNGbXBKQjNNaQ?oc=5",
       "date": "Wed, 23 Sep 2026 14:13:56 GMT",
       "source": "CAIR",
+      "confidence": "high"
+    },
+    {
+      "entity": "LeBron James",
+      "stance": "",
+      "title": "LeBron James mourns his dear friend of almost two decades Warren Buffett - Cleveland Jewish News",
+      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNTFpJdU8tQjVkUm40NVZOay1mbnRCMlFXZlJHNDA1OTcwbGtKQW42eTRfWjBlMHJQNjFKX3ZZd2RSVkVMeXpSU2htemQ4UnpzZkUxOUJBek8tN0ZQUVpqcXpHNFUybzhIbU9MVjZ2ekFTcHFKN2phUkl4WjBFQ1o0eTc0emtRWEpkNUhod1pONmhQcVB0ODgwb3U5RGdFa3lRMzFpVV9rN2tPYVQ2b0Y4Y1NxREUzUkpHall1VGRsY0daYnVpX0dvZUM4LVVkU0tJS1BQdzVNZVhBRmxFQmRJdUhsU0N2STU1TFJXbVU0NW54TFFrN0c4WVduRDdCRVgwcDZfYlZrb2jSAY4CQVVfeXFMTTE5SkxvZnpYUTZGTlJvaHpDamsyQ3JiNnRDMnVWT2NEMHAyeS1pT1FjdTBZSFQtb1BXTlkxZFVqVnRxdGtjRHlzT01JaXd5aHZ6d3FmZEpFNjYxQnU5ME5pQ2hOYnh4M3JwN2dYN3BtSFFaZTNELVRpdW5LRzk5WmowTWtpdTd1MDhUc0M1TVlFaXlZNXNVNVhyamlpQU1va0xtTHh2VjVvV0lXX3E2a01DbmFLdEY0aFFDaGVwSXIxazlnUHRhNFQyTHpZcFF0YW14cWpjMWJoeXBJOHNMSEpuX01KSUF4MXh6MU5vdlNaZW00RVBQb0NpSmxtYlNUOVRRQ1NieWhvdS13X2Nn?oc=5",
+      "date": "Wed, 02 Dec 2026 20:38:00 GMT",
+      "source": "Cleveland Jewish News",
+      "confidence": "high"
+    },
+    {
+      "entity": "Hudson Institute",
+      "stance": "",
+      "title": "Should Trump Back Another Round of Israeli Strikes on Iran? - Hudson Institute",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQlU2aWZCMWNjM1ozT0J5T2ZWUWJnWjlOYkwtN2tQbkxsSGdONXctMVBuQjNWTnpYeUc1bnZwQWRBOXpPbzNQZkpDbGw2WmJNTE5OelB2OTc3YXNWbmVXblMwd1pOZW5qVDVrNGlNd2x0Ui1YT05EYjljY2lvV1pMcUh3WUhiZTUwc1p3bE44RTdpUTlCSmVKRWlBQThjRDNVNXFkVHZ5OUZzamJ3aWhJeFd2eTU?oc=5",
+      "date": "Wed, 02 Dec 2026 19:19:23 GMT",
+      "source": "Hudson Institute",
       "confidence": "high"
     }
   ]
