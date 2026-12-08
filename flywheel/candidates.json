@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-08 02:46 UTC",
-  "count": 6,
+  "generated": "2026-12-08 23:54 UTC",
+  "count": 7,
   "candidates": [
     {
       "name": "Israel Friends",
@@ -83,6 +83,19 @@
           "title": "The Funny Side of Israel with Zach Margolin | StandWithUs Podcast",
           "date": "2026-12-07",
           "link": "https://www.youtube.com/watch?v=QsFxogr92rY"
+        }
+      ]
+    },
+    {
+      "name": "Zach Margolin",
+      "orientation": "ally",
+      "signal": "candidate ALLY (platformed by an ally channel)",
+      "sources": [
+        {
+          "channel": "StandWithUs",
+          "title": "Jewish and proud, and not afraid to say it | Zach Margolin",
+          "date": "2026-12-07",
+          "link": "https://www.youtube.com/shorts/wdwPPPJWfSg"
         }
       ]
     }

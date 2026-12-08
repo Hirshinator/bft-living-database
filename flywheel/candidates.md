@@ -1,6 +1,6 @@
-# Flywheel candidates — 2026-12-08 02:46 UTC
+# Flywheel candidates — 2026-12-08 23:54 UTC
 
-6 new candidate(s) surfaced from monitored channels, not yet in the database.
+7 new candidate(s) surfaced from monitored channels, not yet in the database.
 Review, verify each on the record, then add. (Once added they drop off automatically.)
 
 ### Israel Friends — candidate ALLY (platformed by an ally channel)
@@ -21,3 +21,6 @@ Review, verify each on the record, then add. (Once added they drop off automatic
 
 ### StandWithUs Podcast — candidate ALLY (platformed by an ally channel)
 - [StandWithUs] *The Funny Side of Israel with Zach Margolin | StandWithUs Podcast* (2026-12-07) — https://www.youtube.com/watch?v=QsFxogr92rY
+
+### Zach Margolin — candidate ALLY (platformed by an ally channel)
+- [StandWithUs] *Jewish and proud, and not afraid to say it | Zach Margolin* (2026-12-07) — https://www.youtube.com/shorts/wdwPPPJWfSg
