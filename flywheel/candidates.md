@@ -1,4 +1,4 @@
-# Flywheel candidates — 2026-12-06 21:04 UTC
+# Flywheel candidates — 2026-12-08 02:46 UTC
 
 6 new candidate(s) surfaced from monitored channels, not yet in the database.
 Review, verify each on the record, then add. (Once added they drop off automatically.)
@@ -7,17 +7,17 @@ Review, verify each on the record, then add. (Once added they drop off automatic
 - [IsraelFriends] *Bridge the Ocean: A Live Symposium | Israel Friends* (2026-11-12) — https://www.youtube.com/watch?v=SnyY_zhnD4Q
 - [IsraelFriends] *From the streets of Israel | Israel Friends* (2026-10-06) — https://www.youtube.com/watch?v=kM4MvLCKoKE
 
-### Jasem Al Juraid — candidate ALLY (platformed by an ally channel)
-- [Stand Tall Israel] *Why Is Al Jazeera Different in Arabic and English? | Jasem Al Juraid* (2026-12-02) — https://www.youtube.com/shorts/UtXo60vVC7Y
-
 ### Luis Har — candidate ALLY (platformed by an ally channel)
-- [Stand Tall Israel] *Hamas Told Him Nobody Was Coming. Then the Door Opened. | Luis Har* (2026-12-06) — https://www.youtube.com/watch?v=QpGZZjkGXTg
-
-### Luis Har LIVE — candidate ALLY (platformed by an ally channel)
-- [Stand Tall Israel] *Hamas Held Him for 129 Days. Then Israel Came for Him. | Luis Har LIVE* (2026-12-03) — https://www.youtube.com/watch?v=0bn9wF9RZv8
+- [Stand Tall Israel] *Hamas Told Him NOBODY Was Coming. Then the IDF Came.| Luis Har* (2026-12-06) — https://www.youtube.com/watch?v=QpGZZjkGXTg
 
 ### Mudar Zahran — candidate ALLY (platformed by an ally channel)
 - [Stand Tall Israel] *A Palestinian Muslim Reveals His JEWISH Roots | Mudar Zahran* (2026-12-03) — https://www.youtube.com/watch?v=tM-8NoKKmgc
 
+### Nicholas Lissack — candidate ALLY (platformed by an ally channel)
+- [Stand Tall Israel] *I Feel SAFER in Israel Than in Britain! | Nicholas Lissack* (2026-12-07) — https://www.youtube.com/watch?v=7D3H3T1u6Tk
+
 ### Pastor Michael Clary — candidate ALLY (platformed by an ally channel)
 - [Stand Tall Israel] *Is The West TOO WEAK to Confront Islam? | Pastor Michael Clary* (2026-12-04) — https://www.youtube.com/watch?v=-Mg9F8dmYQA
+
+### StandWithUs Podcast — candidate ALLY (platformed by an ally channel)
+- [StandWithUs] *The Funny Side of Israel with Zach Margolin | StandWithUs Podcast* (2026-12-07) — https://www.youtube.com/watch?v=QsFxogr92rY

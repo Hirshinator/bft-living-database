@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-06 21:08 UTC",
+  "generated": "2026-12-08 02:50 UTC",
   "monitored_total": 1250,
   "swept_this_run": 250,
-  "cursor": 915,
+  "cursor": 1165,
   "count": 120,
   "mentions": [
     {
@@ -780,15 +780,6 @@
       "confidence": "high"
     },
     {
-      "entity": "Pramila Jayapal",
-      "stance": "",
-      "title": "'We need to stop the war in Iran': US Congresswoman Pramila Jayapal - Tête à tête - France 24",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOakM5REJuN2M0NTl1eEw4alFiU1pFWk15NHZGdE95N1ZDOWppQWd6TlI4QnBRbEQwVzYwd25SLTZEalNVbTRHYlVoVm5aWE42aEc0ZVoycHcxRlFMbDRyRHZnTlpDa0RCVldaYWtnMlc2dnFZOVhXd2R1cnJoczdaelNZdjZtcnJpTW53RWxTZDFiODdUbk5aRjZ6b0dNX2FyUVg0UXhVbkZZdWNfY2hpenRwQ2pMYkNsZnNORGpjWGlndGI5RklWM1luNE9MTkVzbDdr?oc=5",
-      "date": "Wed, 25 Nov 2026 15:46:59 GMT",
-      "source": "France 24",
-      "confidence": "high"
-    },
-    {
       "entity": "Mike Huckabee",
       "stance": "",
       "title": "U.S. military aid to Israel will not stop by end of year, envoy Huckabee says - Haaretz",
@@ -803,15 +794,6 @@
       "title": "Shapiro says Biden should’ve done more to rein in Netanyahu - The Hill",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPU1NGRzlxZkxGNF9oV3pqX3FQQmZ0ak5UYzhHR0Z1NVpDSW1FaW80RUdaZm1venRtX1AyaFh4YTdFQmR0bVNuaFo2djdJcHJfWUhOZjJkdV83WEFOajNoZlY0OElYTzc1MEh1TmVwZEI1aG11d3c5aTNCU0RnVFZmY0Jia1JRRXBz0gGOAUFVX3lxTE1pdWVjc19tYzFINk1WYzdJbDJ1TmVKS1c4cTNuQ0xFUlFDTVM0RXFfTUhWMmpHRFhpcmk4SGFnY3ljZHhpV3RrUHEweU94TUM3V2UyUFR0d2ZlYXh4WFZKYmE0NmtQdk0ydHFLamxLMUl0SmNXajhocjFJVVZkUFVqZmFNUS1WU3BpYUVuQ1E?oc=5",
       "date": "Wed, 25 Nov 2026 15:41:00 GMT",
-      "source": "The Hill",
-      "confidence": "high"
-    },
-    {
-      "entity": "Robby Soave",
-      "stance": "",
-      "title": "What?! Cenk Uygur blames Israel for Jensen Huang debacle: Robby Soave | RISING - The Hill",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbnAtZ3hnaV9qZjk4ZDFmV2pKN2c2dW1hTGt3UzRRUlNCNmtYaGRTcG5DOGVOTmFDM1B6T3pZUDFHazAyNzdiNkNPd0EtU1JvOXhBdm1TU2w0RjVQWm5WdGlLd0w2MVVUbEVuMVBMV1pqckdtRFNNTEYyUkkxOFA4VmJabzM2eVNjOVVZcWJRcGkxYnhYbnB5Z0gyY2lKNEtOUWFFbXNzZEpvdm5vY1E?oc=5",
-      "date": "Wed, 25 Nov 2026 14:39:00 GMT",
       "source": "The Hill",
       "confidence": "high"
     },
@@ -834,15 +816,6 @@
       "confidence": "high"
     },
     {
-      "entity": "Steny Hoyer",
-      "stance": "",
-      "title": "Herzog to honor veteran Democratic lawmaker Steny Hoyer, Jewish communal leaders with Presidential Medal - The Times of Israel",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQb0x4WHkwRDlwc0w4M1BFc3dZcXJwT3g1amhKb25zR3JzT1pTaDJVcjFpVjBFS25IUW5zM25XZ3pBVnh6eVAzVzBwcFNXYTdLQm5VbDJQV1RKYmptdUkxMUlJNU9HSjFqT2RIdEVSbjlOUm5SN0lqX2h6VUVROGw3MW5kU2tUMVo2UlEyQkhPbGxYSjcwNmtNejhGdFg3UlVmTU1GcjA1VUJ4TjdKamxiN2N1cmRSZ0xSSElmUzZXZFVwdko4Y3Y3UEp1ZHdxSW95UDZaVnBGZVVtbVlVb2lzRXVSZw?oc=5",
-      "date": "Wed, 25 Nov 2026 13:20:41 GMT",
-      "source": "The Times of Israel",
-      "confidence": "high"
-    },
-    {
       "entity": "National Review",
       "stance": "",
       "title": "Chris Van Hollen’s Anti-Israel Turn - National Review",
@@ -858,6 +831,33 @@
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSi1JWngwMGxlR3JMa1NfMTZuTHpFRmh5SExKbWk2Qnp3RzZoRW9rZTU5WWhUckJMTTJlZXl4UVVBWDdzSkNITWFFNkYwTUQ2eGtNSnlZek5kWjFkOWUyM0tfX0VmZVhGN2JqQWVpcWhISC1PVHJzRGVPQk03QkdfY0hfTTVtQ1dHenFGN3h5cUhQbHhnU2Fz?oc=5",
       "date": "Wed, 25 Nov 2026 11:00:00 GMT",
       "source": "National Review",
+      "confidence": "high"
+    },
+    {
+      "entity": "Pramila Jayapal",
+      "stance": "",
+      "title": "'We need to stop the war in Iran': US Congresswoman Pramila Jayapal - Tête à tête - France 24",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOakM5REJuN2M0NTl1eEw4alFiU1pFWk15NHZGdE95N1ZDOWppQWd6TlI4QnBRbEQwVzYwd25SLTZEalNVbTRHYlVoVm5aWE42aEc0ZVoycHcxRlFMbDRyRHZnTlpDa0RCVldaYWtnMlc2dnFZOVhXd2R1cnJoczdaelNZdjZtcnJpTW53RWxTZDFiODdUbk5aRjZ6b0dNX2FyUVg0UXhVbkZZdWNfY2hpenRwQ2pMYkNsZnNORGpjWGlndGI5RklWM1luNE9MTkVzbDdr?oc=5",
+      "date": "Wed, 25 Nov 2026 08:00:00 GMT",
+      "source": "France 24",
+      "confidence": "high"
+    },
+    {
+      "entity": "Robby Soave",
+      "stance": "",
+      "title": "What?! Cenk Uygur blames Israel for Jensen Huang debacle: Robby Soave | RISING - The Hill",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbnAtZ3hnaV9qZjk4ZDFmV2pKN2c2dW1hTGt3UzRRUlNCNmtYaGRTcG5DOGVOTmFDM1B6T3pZUDFHazAyNzdiNkNPd0EtU1JvOXhBdm1TU2w0RjVQWm5WdGlLd0w2MVVUbEVuMVBMV1pqckdtRFNNTEYyUkkxOFA4VmJabzM2eVNjOVVZcWJRcGkxYnhYbnB5Z0gyY2lKNEtOUWFFbXNzZEpvdm5vY1E?oc=5",
+      "date": "Wed, 25 Nov 2026 08:00:00 GMT",
+      "source": "The Hill",
+      "confidence": "high"
+    },
+    {
+      "entity": "Steny Hoyer",
+      "stance": "",
+      "title": "Herzog to honor veteran Democratic lawmaker Steny Hoyer, Jewish communal leaders with Presidential Medal - The Times of Israel",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQb0x4WHkwRDlwc0w4M1BFc3dZcXJwT3g1amhKb25zR3JzT1pTaDJVcjFpVjBFS25IUW5zM25XZ3pBVnh6eVAzVzBwcFNXYTdLQm5VbDJQV1RKYmptdUkxMUlJNU9HSjFqT2RIdEVSbjlOUm5SN0lqX2h6VUVROGw3MW5kU2tUMVo2UlEyQkhPbGxYSjcwNmtNejhGdFg3UlVmTU1GcjA1VUJ4TjdKamxiN2N1cmRSZ0xSSElmUzZXZFVwdko4Y3Y3UEp1ZHdxSW95UDZaVnBGZVVtbVlVb2lzRXVSZw?oc=5",
+      "date": "Wed, 25 Nov 2026 08:00:00 GMT",
+      "source": "The Times of Israel",
       "confidence": "high"
     },
     {
@@ -1068,21 +1068,21 @@
       "confidence": "high"
     },
     {
-      "entity": "LeBron James",
+      "entity": "Pete Hegseth",
       "stance": "",
-      "title": "LeBron James mourns his dear friend of almost two decades Warren Buffett - Cleveland Jewish News",
-      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNTFpJdU8tQjVkUm40NVZOay1mbnRCMlFXZlJHNDA1OTcwbGtKQW42eTRfWjBlMHJQNjFKX3ZZd2RSVkVMeXpSU2htemQ4UnpzZkUxOUJBek8tN0ZQUVpqcXpHNFUybzhIbU9MVjZ2ekFTcHFKN2phUkl4WjBFQ1o0eTc0emtRWEpkNUhod1pONmhQcVB0ODgwb3U5RGdFa3lRMzFpVV9rN2tPYVQ2b0Y4Y1NxREUzUkpHall1VGRsY0daYnVpX0dvZUM4LVVkU0tJS1BQdzVNZVhBRmxFQmRJdUhsU0N2STU1TFJXbVU0NW54TFFrN0c4WVduRDdCRVgwcDZfYlZrb2jSAY4CQVVfeXFMTTE5SkxvZnpYUTZGTlJvaHpDamsyQ3JiNnRDMnVWT2NEMHAyeS1pT1FjdTBZSFQtb1BXTlkxZFVqVnRxdGtjRHlzT01JaXd5aHZ6d3FmZEpFNjYxQnU5ME5pQ2hOYnh4M3JwN2dYN3BtSFFaZTNELVRpdW5LRzk5WmowTWtpdTd1MDhUc0M1TVlFaXlZNXNVNVhyamlpQU1va0xtTHh2VjVvV0lXX3E2a01DbmFLdEY0aFFDaGVwSXIxazlnUHRhNFQyTHpZcFF0YW14cWpjMWJoeXBJOHNMSEpuX01KSUF4MXh6MU5vdlNaZW00RVBQb0NpSmxtYlNUOVRRQ1NieWhvdS13X2Nn?oc=5",
-      "date": "Wed, 02 Dec 2026 20:38:00 GMT",
-      "source": "Cleveland Jewish News",
+      "title": "Key Hegseth adviser faces questions over ties to Israeli defense contractor and Saudi Arabia - The Guardian",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOektDcHNLTnJVdGQtUFpFelJJNFZaN1R3dElHdFNKcEdMTHNjME9zMTk0RF9CQzctZHo5bzV0cllaVlVpeGpSaFpKaG0wWGkyMC1OcFlNdDJvaWRHU2dvVzBYSEpfWl94QzY2NjR0MzBfMzdhU1hRMl8xenBCNS1yeE9iTjA?oc=5",
+      "date": "Wed, 18 Nov 2026 08:00:00 GMT",
+      "source": "The Guardian",
       "confidence": "high"
     },
     {
-      "entity": "Hudson Institute",
+      "entity": "Ro Khanna",
       "stance": "",
-      "title": "Should Trump Back Another Round of Israeli Strikes on Iran? - Hudson Institute",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQlU2aWZCMWNjM1ozT0J5T2ZWUWJnWjlOYkwtN2tQbkxsSGdONXctMVBuQjNWTnpYeUc1bnZwQWRBOXpPbzNQZkpDbGw2WmJNTE5OelB2OTc3YXNWbmVXblMwd1pOZW5qVDVrNGlNd2x0Ui1YT05EYjljY2lvV1pMcUh3WUhiZTUwc1p3bE44RTdpUTlCSmVKRWlBQThjRDNVNXFkVHZ5OUZzamJ3aWhJeFd2eTU?oc=5",
-      "date": "Wed, 02 Dec 2026 19:19:23 GMT",
-      "source": "Hudson Institute",
+      "title": "Opinion | Why Ro Khanna’s Iran war refund check proposal is 'slopulism' - MS NOW",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5KRmlXQm4zaF96NXJMQkpUallJWW16cGJMYTU3bm5fOEJSYU1PWGZXZkRIcFFQd08yM2ZwVXlCN3JxbHFTTldoNDJHdW4tNzg3Vmx6Vzd1VnBWRVF5WlFLZWxGRFJSYVBSbmx5bVJqUEkyQQ?oc=5",
+      "date": "Wed, 18 Nov 2026 08:00:00 GMT",
+      "source": "MS NOW",
       "confidence": "high"
     }
   ]
