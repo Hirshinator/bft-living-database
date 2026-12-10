@@ -1,7 +1,26 @@
 {
-  "generated": "2026-12-08 23:54 UTC",
-  "count": 7,
+  "generated": "2026-12-10 03:55 UTC",
+  "count": 6,
   "candidates": [
+    {
+      "name": "Abhijit Iyer-Mitra",
+      "orientation": "ally",
+      "signal": "candidate ALLY (platformed by an ally channel)",
+      "sources": [
+        {
+          "channel": "Stand Tall Israel",
+          "title": "Why Is Israel Singled Out? | Abhijit Iyer-Mitra",
+          "date": "2026-12-09",
+          "link": "https://www.youtube.com/shorts/rSo_NJXTkP4"
+        },
+        {
+          "channel": "Stand Tall Israel",
+          "title": "The BUSINESS of Hating Israel… | Abhijit Iyer-Mitra",
+          "date": "2026-12-09",
+          "link": "https://www.youtube.com/watch?v=PAEW_w7JfSg"
+        }
+      ]
+    },
     {
       "name": "Israel Friends",
       "orientation": "ally",
@@ -35,19 +54,6 @@
       ]
     },
     {
-      "name": "Mudar Zahran",
-      "orientation": "ally",
-      "signal": "candidate ALLY (platformed by an ally channel)",
-      "sources": [
-        {
-          "channel": "Stand Tall Israel",
-          "title": "A Palestinian Muslim Reveals His JEWISH Roots | Mudar Zahran",
-          "date": "2026-12-03",
-          "link": "https://www.youtube.com/watch?v=tM-8NoKKmgc"
-        }
-      ]
-    },
-    {
       "name": "Nicholas Lissack",
       "orientation": "ally",
       "signal": "candidate ALLY (platformed by an ally channel)",
@@ -57,19 +63,6 @@
           "title": "I Feel SAFER in Israel Than in Britain! | Nicholas Lissack",
           "date": "2026-12-07",
           "link": "https://www.youtube.com/watch?v=7D3H3T1u6Tk"
-        }
-      ]
-    },
-    {
-      "name": "Pastor Michael Clary",
-      "orientation": "ally",
-      "signal": "candidate ALLY (platformed by an ally channel)",
-      "sources": [
-        {
-          "channel": "Stand Tall Israel",
-          "title": "Is The West TOO WEAK to Confront Islam? | Pastor Michael Clary",
-          "date": "2026-12-04",
-          "link": "https://www.youtube.com/watch?v=-Mg9F8dmYQA"
         }
       ]
     },

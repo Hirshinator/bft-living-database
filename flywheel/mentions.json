@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-08 23:58 UTC",
+  "generated": "2026-12-10 03:59 UTC",
   "monitored_total": 1250,
   "swept_this_run": 250,
-  "cursor": 165,
+  "cursor": 415,
   "count": 120,
   "mentions": [
     {
@@ -1068,21 +1068,21 @@
       "confidence": "high"
     },
     {
-      "entity": "Pete Hegseth",
-      "stance": "",
-      "title": "Key Hegseth adviser faces questions over ties to Israeli defense contractor and Saudi Arabia - The Guardian",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOektDcHNLTnJVdGQtUFpFelJJNFZaN1R3dElHdFNKcEdMTHNjME9zMTk0RF9CQzctZHo5bzV0cllaVlVpeGpSaFpKaG0wWGkyMC1OcFlNdDJvaWRHU2dvVzBYSEpfWl94QzY2NjR0MzBfMzdhU1hRMl8xenBCNS1yeE9iTjA?oc=5",
+      "entity": "Rabbi Tovia Singer",
+      "stance": "pro",
+      "title": "Israel's missionary problem a 'stage four cancer,' counter-missionary rabbi Tovia Singer says - The Jerusalem Post",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8wY05UVmV3RS0tX092ZVRkMTRNYWg3d2pJSTEzNWo2SXlLejdUQkthT1lZRjNIRDRVZVRfNWRMQ0JNWUhlU1EteXpiM0pnclZZQmM2N1Q1dw?oc=5",
       "date": "Wed, 18 Nov 2026 08:00:00 GMT",
-      "source": "The Guardian",
+      "source": "The Jerusalem Post",
       "confidence": "high"
     },
     {
-      "entity": "Ro Khanna",
-      "stance": "",
-      "title": "Opinion | Why Ro Khanna’s Iran war refund check proposal is 'slopulism' - MS NOW",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5KRmlXQm4zaF96NXJMQkpUallJWW16cGJMYTU3bm5fOEJSYU1PWGZXZkRIcFFQd08yM2ZwVXlCN3JxbHFTTldoNDJHdW4tNzg3Vmx6Vzd1VnBWRVF5WlFLZWxGRFJSYVBSbmx5bVJqUEkyQQ?oc=5",
+      "entity": "Shai Albrecht",
+      "stance": "pro",
+      "title": "The Rise of Antisemitism Since Oct 7: An Exclusive Interview with Shai Albrecht - The Times of Israel",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPOU5JMnFqU01SV3pQU1hkYmQ3LVk2aXpHbm9iMkV5VE9EYi01YzZhUFAtS3pwNV9XbWFFeU5fbE5BZXdBc0plVkRaMTcwa1pkZWZOWWJucXBkZ1FVOXZ3RTU1b1FlZWdnaE5CMXh4Z3dWcUU3ekF1ZkE1WFdCdFJCTGhKYWRNb3FQRUo5Wmp5N0JkMlhrZkVBQURFeE5oX3FYV2ZrRXg4MjN4RW9namVDeg?oc=5",
       "date": "Wed, 18 Nov 2026 08:00:00 GMT",
-      "source": "MS NOW",
+      "source": "The Times of Israel",
       "confidence": "high"
     }
   ]
