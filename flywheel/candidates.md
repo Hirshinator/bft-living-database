@@ -1,6 +1,6 @@
-# Flywheel candidates — 2026-12-10 03:55 UTC
+# Flywheel candidates — 2026-12-11 06:24 UTC
 
-6 new candidate(s) surfaced from monitored channels, not yet in the database.
+5 new candidate(s) surfaced from monitored channels, not yet in the database.
 Review, verify each on the record, then add. (Once added they drop off automatically.)
 
 ### Abhijit Iyer-Mitra — candidate ALLY (platformed by an ally channel)
@@ -10,9 +10,6 @@ Review, verify each on the record, then add. (Once added they drop off automatic
 ### Israel Friends — candidate ALLY (platformed by an ally channel)
 - [IsraelFriends] *Bridge the Ocean: A Live Symposium | Israel Friends* (2026-11-12) — https://www.youtube.com/watch?v=SnyY_zhnD4Q
 - [IsraelFriends] *From the streets of Israel | Israel Friends* (2026-10-06) — https://www.youtube.com/watch?v=kM4MvLCKoKE
-
-### Luis Har — candidate ALLY (platformed by an ally channel)
-- [Stand Tall Israel] *Hamas Told Him NOBODY Was Coming. Then the IDF Came.| Luis Har* (2026-12-06) — https://www.youtube.com/watch?v=QpGZZjkGXTg
 
 ### Nicholas Lissack — candidate ALLY (platformed by an ally channel)
 - [Stand Tall Israel] *I Feel SAFER in Israel Than in Britain! | Nicholas Lissack* (2026-12-07) — https://www.youtube.com/watch?v=7D3H3T1u6Tk

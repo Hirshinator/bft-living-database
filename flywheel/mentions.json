@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-10 03:59 UTC",
+  "generated": "2026-12-11 06:28 UTC",
   "monitored_total": 1250,
   "swept_this_run": 250,
-  "cursor": 415,
+  "cursor": 665,
   "count": 120,
   "mentions": [
     {
@@ -735,15 +735,6 @@
       "confidence": "high"
     },
     {
-      "entity": "Chris Van Hollen",
-      "stance": "",
-      "title": "Van Hollen’s Challenge to Schumer Highlights Democratic Rift on Israel - The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVDdPRlpmYWwzdTVNWUVURHRCNVBEUTR2TTVkWkloanN5djUtb0pKbVNyTmNoa2pvTHlSdGpEdjFXMDlrREo0bnFhbXZBUUdQWlk5Z01qUk16UnE5SGVILWdBMjJjeTQ3RGFoSHRWcWVzUWRQTGlqZFpycmNVSmszcmgtTDZZRE9PTDVVNQ?oc=5",
-      "date": "Wed, 25 Nov 2026 16:41:30 GMT",
-      "source": "The New York Times",
-      "confidence": "high"
-    },
-    {
       "entity": "Replit",
       "stance": "hostile",
       "title": "Palestinian-Jordanian-American CEO of Replit Amjad Masad Welcomes Jensen Huang’s Return to NVIDIA - lovin.co",
@@ -834,6 +825,24 @@
       "confidence": "high"
     },
     {
+      "entity": "Cenk Uygur",
+      "stance": "",
+      "title": "Cenk Uygur blames Israel for Jensen Huang debacle — what?!? - The Hill",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNczhIcl9WQW1WV0NaMEZqVVd5U1JqQWY0QjZpZ25QenFQQVFJcU9QcFl2eHdzQm1mME54T08yQ1FucG1sY1hrajZhWjctWTBQUFpTYnBiOXlIR210dU9KNktmVE4yVlRMNlotSVpObTNvNE5tRTRDQ2tiTWR6akFDWG9USVpUb1XSAYwBQVVfeXFMTlRBdkNtNFRrX2thd2dZaXJINlBGS0xqTGVHSWpkTUpvdEd1LTdSbXlVcUlIdHVzeHA4X21sWGM3aE5CX2hoZ295UF9VT3NWN2R2VTBfQ2JvTHJKZmRhNFZSZV9DXzhiTlVmMElaRTVteDIwUUdhek5lay14NVBYNk1qb2FYX216Y2M4dXA?oc=5",
+      "date": "Wed, 25 Nov 2026 08:00:00 GMT",
+      "source": "The Hill",
+      "confidence": "high"
+    },
+    {
+      "entity": "Chris Van Hollen",
+      "stance": "",
+      "title": "Van Hollen’s Challenge to Schumer Highlights Democratic Rift on Israel - The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVDdPRlpmYWwzdTVNWUVURHRCNVBEUTR2TTVkWkloanN5djUtb0pKbVNyTmNoa2pvTHlSdGpEdjFXMDlrREo0bnFhbXZBUUdQWlk5Z01qUk16UnE5SGVILWdBMjJjeTQ3RGFoSHRWcWVzUWRQTGlqZFpycmNVSmszcmgtTDZZRE9PTDVVNQ?oc=5",
+      "date": "Wed, 25 Nov 2026 08:00:00 GMT",
+      "source": "The New York Times",
+      "confidence": "high"
+    },
+    {
       "entity": "Pramila Jayapal",
       "stance": "",
       "title": "'We need to stop the war in Iran': US Congresswoman Pramila Jayapal - Tête à tête - France 24",
@@ -876,15 +885,6 @@
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaFYtR2ZXbDB6VGRoem4wc0VhbC1Cb1BGaGY0LXBGT3p4TGx2RU14TmlnN012YzJteDRsdE9FQ0cydndoTWtsLTVlZ1dVYjNzYkpkWFRsLThrazVzd2FtczJSY01SR0Y4Vi03N015ZnFMbFNiVk9oNnp2bjB6SGxUVm5LYTFMZE0yZ1hmakJSREZtU2J0b21ic3JheFJxemQ1T082VE1tX2trMGpTdFBjcEY2VUd2djNTTF9KVFZua9IBxAFBVV95cUxQM3lkOGppbEtoam9Ccnd0UmUtbkM2NXZKdExzRzgyN3F1QTdZTEJqa081QWU1X3BVbXFrVVN1M1VFRVNjc0JLSFplU05Pb3lTWGY1Tmdoa3N0T01OS1VWUm10LVdCTERVY2liaFdyZDJuZHB3VWIyN1FHRXU3ZGEyd0UwWmRzU2ptNHpuN0hwRy1Ia1lTcl81TjdZZDVxNk5mVjJNQXpDdkFyNFlrbnFyX1lxNURzLXBxRnZTZU5wRFVQVWxx?oc=5",
       "date": "Wed, 25 Nov 2026 08:00:00 GMT",
       "source": "The Times of Israel",
-      "confidence": "high"
-    },
-    {
-      "entity": "Cenk Uygur",
-      "stance": "",
-      "title": "Cenk Uygur blames Israel for Jensen Huang debacle — what?!? - The Hill",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNczhIcl9WQW1WV0NaMEZqVVd5U1JqQWY0QjZpZ25QenFQQVFJcU9QcFl2eHdzQm1mME54T08yQ1FucG1sY1hrajZhWjctWTBQUFpTYnBiOXlIR210dU9KNktmVE4yVlRMNlotSVpObTNvNE5tRTRDQ2tiTWR6akFDWG9USVpUb1XSAYwBQVVfeXFMTlRBdkNtNFRrX2thd2dZaXJINlBGS0xqTGVHSWpkTUpvdEd1LTdSbXlVcUlIdHVzeHA4X21sWGM3aE5CX2hoZ295UF9VT3NWN2R2VTBfQ2JvTHJKZmRhNFZSZV9DXzhiTlVmMElaRTVteDIwUUdhek5lay14NVBYNk1qb2FYX216Y2M4dXA?oc=5",
-      "date": "Wed, 25 Nov 2026 08:00:00 GMT",
-      "source": "The Hill",
       "confidence": "high"
     },
     {
