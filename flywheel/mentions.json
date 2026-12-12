@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-11 06:28 UTC",
+  "generated": "2026-12-12 06:25 UTC",
   "monitored_total": 1250,
   "swept_this_run": 250,
-  "cursor": 665,
+  "cursor": 915,
   "count": 120,
   "mentions": [
     {
@@ -825,6 +825,24 @@
       "confidence": "high"
     },
     {
+      "entity": "Jon Ossoff",
+      "stance": "",
+      "title": "The rise of Ossoff and Rubio means Jewish voters may get the 2028 presidential candidates they want - The Forward",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE94MzJvTW9MZGdiNE5UMzdFWU42VXFtaWg0eXpJRGJUZzNmWkk1aU5uSGZ3M2trRDd6TDZUWDh4Vmkzdm9XNXlUQUlkQWFlQzczNEZyb24xeHQtQjJLWUNES1dmelpHanNRZVloQUNXQndQZkc4aGw4b2M0eTJHbGM?oc=5",
+      "date": "Wed, 25 Nov 2026 08:00:00 GMT",
+      "source": "The Forward",
+      "confidence": "high"
+    },
+    {
+      "entity": "Josh Shapiro",
+      "stance": "",
+      "title": "Josh Shapiro, set to run in 2028, slams ‘failed’ Netanyahu, says Biden didn’t check Israel enough - The Times of Israel",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaFYtR2ZXbDB6VGRoem4wc0VhbC1Cb1BGaGY0LXBGT3p4TGx2RU14TmlnN012YzJteDRsdE9FQ0cydndoTWtsLTVlZ1dVYjNzYkpkWFRsLThrazVzd2FtczJSY01SR0Y4Vi03N015ZnFMbFNiVk9oNnp2bjB6SGxUVm5LYTFMZE0yZ1hmakJSREZtU2J0b21ic3JheFJxemQ1T082VE1tX2trMGpTdFBjcEY2VUd2djNTTF9KVFZua9IBxAFBVV95cUxQM3lkOGppbEtoam9Ccnd0UmUtbkM2NXZKdExzRzgyN3F1QTdZTEJqa081QWU1X3BVbXFrVVN1M1VFRVNjc0JLSFplU05Pb3lTWGY1Tmdoa3N0T01OS1VWUm10LVdCTERVY2liaFdyZDJuZHB3VWIyN1FHRXU3ZGEyd0UwWmRzU2ptNHpuN0hwRy1Ia1lTcl81TjdZZDVxNk5mVjJNQXpDdkFyNFlrbnFyX1lxNURzLXBxRnZTZU5wRFVQVWxx?oc=5",
+      "date": "Wed, 25 Nov 2026 08:00:00 GMT",
+      "source": "The Times of Israel",
+      "confidence": "high"
+    },
+    {
       "entity": "Cenk Uygur",
       "stance": "",
       "title": "Cenk Uygur blames Israel for Jensen Huang debacle — what?!? - The Hill",
@@ -865,24 +883,6 @@
       "stance": "",
       "title": "Herzog to honor veteran Democratic lawmaker Steny Hoyer, Jewish communal leaders with Presidential Medal - The Times of Israel",
       "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQb0x4WHkwRDlwc0w4M1BFc3dZcXJwT3g1amhKb25zR3JzT1pTaDJVcjFpVjBFS25IUW5zM25XZ3pBVnh6eVAzVzBwcFNXYTdLQm5VbDJQV1RKYmptdUkxMUlJNU9HSjFqT2RIdEVSbjlOUm5SN0lqX2h6VUVROGw3MW5kU2tUMVo2UlEyQkhPbGxYSjcwNmtNejhGdFg3UlVmTU1GcjA1VUJ4TjdKamxiN2N1cmRSZ0xSSElmUzZXZFVwdko4Y3Y3UEp1ZHdxSW95UDZaVnBGZVVtbVlVb2lzRXVSZw?oc=5",
-      "date": "Wed, 25 Nov 2026 08:00:00 GMT",
-      "source": "The Times of Israel",
-      "confidence": "high"
-    },
-    {
-      "entity": "Jon Ossoff",
-      "stance": "",
-      "title": "The rise of Ossoff and Rubio means Jewish voters may get the 2028 presidential candidates they want - The Forward",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE94MzJvTW9MZGdiNE5UMzdFWU42VXFtaWg0eXpJRGJUZzNmWkk1aU5uSGZ3M2trRDd6TDZUWDh4Vmkzdm9XNXlUQUlkQWFlQzczNEZyb24xeHQtQjJLWUNES1dmelpHanNRZVloQUNXQndQZkc4aGw4b2M0eTJHbGM?oc=5",
-      "date": "Wed, 25 Nov 2026 08:00:00 GMT",
-      "source": "The Forward",
-      "confidence": "high"
-    },
-    {
-      "entity": "Josh Shapiro",
-      "stance": "",
-      "title": "Josh Shapiro, set to run in 2028, slams ‘failed’ Netanyahu, says Biden didn’t check Israel enough - The Times of Israel",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaFYtR2ZXbDB6VGRoem4wc0VhbC1Cb1BGaGY0LXBGT3p4TGx2RU14TmlnN012YzJteDRsdE9FQ0cydndoTWtsLTVlZ1dVYjNzYkpkWFRsLThrazVzd2FtczJSY01SR0Y4Vi03N015ZnFMbFNiVk9oNnp2bjB6SGxUVm5LYTFMZE0yZ1hmakJSREZtU2J0b21ic3JheFJxemQ1T082VE1tX2trMGpTdFBjcEY2VUd2djNTTF9KVFZua9IBxAFBVV95cUxQM3lkOGppbEtoam9Ccnd0UmUtbkM2NXZKdExzRzgyN3F1QTdZTEJqa081QWU1X3BVbXFrVVN1M1VFRVNjc0JLSFplU05Pb3lTWGY1Tmdoa3N0T01OS1VWUm10LVdCTERVY2liaFdyZDJuZHB3VWIyN1FHRXU3ZGEyd0UwWmRzU2ptNHpuN0hwRy1Ia1lTcl81TjdZZDVxNk5mVjJNQXpDdkFyNFlrbnFyX1lxNURzLXBxRnZTZU5wRFVQVWxx?oc=5",
       "date": "Wed, 25 Nov 2026 08:00:00 GMT",
       "source": "The Times of Israel",
       "confidence": "high"
