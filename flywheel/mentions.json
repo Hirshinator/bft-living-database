@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-12 06:25 UTC",
+  "generated": "2026-12-13 05:07 UTC",
   "monitored_total": 1250,
   "swept_this_run": 250,
-  "cursor": 915,
+  "cursor": 1165,
   "count": 120,
   "mentions": [
     {
@@ -717,24 +717,6 @@
       "confidence": "high"
     },
     {
-      "entity": "Steny Hoyer",
-      "stance": "",
-      "title": "Steny Hoyer, Haim Saban, Mike Evans among 9 figures to be honored by Israel - Jewish Telegraphic Agency",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTUFRX3dTTTUtNzg3THIwSVoxbjN6Sy01Sko0NGRDUjRtNVpIZ3MzeGJ2V1h0MWdzdGFFUUxRZmhEeWZzaEhzd1ZJalRRblBVVUQwbHNiM1hNeUM2b3pBbmVWa2ltRjMwWjQ0TU5QMEozVHROX2hpb2RFMG43NkEtVzF1NC1jLUFlRGZ2dmdYMnByWHJabV9NYnNTUWxEc2tpbkhjRHc0UTcyYTZiaTk2LQ?oc=5",
-      "date": "Wed, 25 Nov 2026 20:20:06 GMT",
-      "source": "Jewish Telegraphic Agency",
-      "confidence": "high"
-    },
-    {
-      "entity": "Mike Evans",
-      "stance": "",
-      "title": "Mike Evans set to become first evangelical Christian to receive Israel’s Presidential Medal of Honor - Ynetnews",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8yaGw1bF9pd3MzTXhNTHRESUVkTmE1RzNWczBLYzBONXNocm5NVW1EaXRMazBEcVlqZFgzaEJsY1c1NkpwUjRrU0Z5UlVtclpneG8wX1JB?oc=5",
-      "date": "Wed, 25 Nov 2026 17:09:34 GMT",
-      "source": "Ynetnews",
-      "confidence": "high"
-    },
-    {
       "entity": "Replit",
       "stance": "hostile",
       "title": "Palestinian-Jordanian-American CEO of Replit Amjad Masad Welcomes Jensen Huang’s Return to NVIDIA - lovin.co",
@@ -825,6 +807,69 @@
       "confidence": "high"
     },
     {
+      "entity": "Mike Evans",
+      "stance": "",
+      "title": "Steny Hoyer, Haim Saban, Mike Evans among 9 figures to be honored by Israel - Jewish Telegraphic Agency",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTUFRX3dTTTUtNzg3THIwSVoxbjN6Sy01Sko0NGRDUjRtNVpIZ3MzeGJ2V1h0MWdzdGFFUUxRZmhEeWZzaEhzd1ZJalRRblBVVUQwbHNiM1hNeUM2b3pBbmVWa2ltRjMwWjQ0TU5QMEozVHROX2hpb2RFMG43NkEtVzF1NC1jLUFlRGZ2dmdYMnByWHJabV9NYnNTUWxEc2tpbkhjRHc0UTcyYTZiaTk2LQ?oc=5",
+      "date": "Wed, 25 Nov 2026 08:00:00 GMT",
+      "source": "Jewish Telegraphic Agency",
+      "confidence": "high"
+    },
+    {
+      "entity": "Mike Evans",
+      "stance": "",
+      "title": "Mike Evans set to become first evangelical Christian to receive Israel’s Presidential Medal of Honor - Ynetnews",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8yaGw1bF9pd3MzTXhNTHRESUVkTmE1RzNWczBLYzBONXNocm5NVW1EaXRMazBEcVlqZFgzaEJsY1c1NkpwUjRrU0Z5UlVtclpneG8wX1JB?oc=5",
+      "date": "Wed, 25 Nov 2026 08:00:00 GMT",
+      "source": "Ynetnews",
+      "confidence": "high"
+    },
+    {
+      "entity": "Myron Gaines",
+      "stance": "",
+      "title": "Watch: Pro-Israel advocate confronts Holocaust denier Myron Gaines at UCLA - Israel National News",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1jQVVQdWNqbGVZLUN2QnZPcEFoR3FDOVUtbjJIM1paTy1sd2Qtc3NuOF9Za0xZaDBneVhKcDlCMzZmX3lvWEd4Ukg4aENDY3JTQ2NmeDM0RVcyUQ?oc=5",
+      "date": "Wed, 25 Nov 2026 08:00:00 GMT",
+      "source": "Israel National News",
+      "confidence": "high"
+    },
+    {
+      "entity": "Pramila Jayapal",
+      "stance": "",
+      "title": "'We need to stop the war in Iran': US Congresswoman Pramila Jayapal - Tête à tête - France 24",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOakM5REJuN2M0NTl1eEw4alFiU1pFWk15NHZGdE95N1ZDOWppQWd6TlI4QnBRbEQwVzYwd25SLTZEalNVbTRHYlVoVm5aWE42aEc0ZVoycHcxRlFMbDRyRHZnTlpDa0RCVldaYWtnMlc2dnFZOVhXd2R1cnJoczdaelNZdjZtcnJpTW53RWxTZDFiODdUbk5aRjZ6b0dNX2FyUVg0UXhVbkZZdWNfY2hpenRwQ2pMYkNsZnNORGpjWGlndGI5RklWM1luNE9MTkVzbDdr?oc=5",
+      "date": "Wed, 25 Nov 2026 08:00:00 GMT",
+      "source": "France 24",
+      "confidence": "high"
+    },
+    {
+      "entity": "Robby Soave",
+      "stance": "",
+      "title": "What?! Cenk Uygur blames Israel for Jensen Huang debacle: Robby Soave | RISING - The Hill",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbnAtZ3hnaV9qZjk4ZDFmV2pKN2c2dW1hTGt3UzRRUlNCNmtYaGRTcG5DOGVOTmFDM1B6T3pZUDFHazAyNzdiNkNPd0EtU1JvOXhBdm1TU2w0RjVQWm5WdGlLd0w2MVVUbEVuMVBMV1pqckdtRFNNTEYyUkkxOFA4VmJabzM2eVNjOVVZcWJRcGkxYnhYbnB5Z0gyY2lKNEtOUWFFbXNzZEpvdm5vY1E?oc=5",
+      "date": "Wed, 25 Nov 2026 08:00:00 GMT",
+      "source": "The Hill",
+      "confidence": "high"
+    },
+    {
+      "entity": "Steny Hoyer",
+      "stance": "",
+      "title": "Steny Hoyer, Haim Saban, Mike Evans among 9 figures to be honored by Israel - Jewish Telegraphic Agency",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTUFRX3dTTTUtNzg3THIwSVoxbjN6Sy01Sko0NGRDUjRtNVpIZ3MzeGJ2V1h0MWdzdGFFUUxRZmhEeWZzaEhzd1ZJalRRblBVVUQwbHNiM1hNeUM2b3pBbmVWa2ltRjMwWjQ0TU5QMEozVHROX2hpb2RFMG43NkEtVzF1NC1jLUFlRGZ2dmdYMnByWHJabV9NYnNTUWxEc2tpbkhjRHc0UTcyYTZiaTk2LQ?oc=5",
+      "date": "Wed, 25 Nov 2026 08:00:00 GMT",
+      "source": "Jewish Telegraphic Agency",
+      "confidence": "high"
+    },
+    {
+      "entity": "Steny Hoyer",
+      "stance": "",
+      "title": "Herzog to honor veteran Democratic lawmaker Steny Hoyer, Jewish communal leaders with Presidential Medal - The Times of Israel",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQb0x4WHkwRDlwc0w4M1BFc3dZcXJwT3g1amhKb25zR3JzT1pTaDJVcjFpVjBFS25IUW5zM25XZ3pBVnh6eVAzVzBwcFNXYTdLQm5VbDJQV1RKYmptdUkxMUlJNU9HSjFqT2RIdEVSbjlOUm5SN0lqX2h6VUVROGw3MW5kU2tUMVo2UlEyQkhPbGxYSjcwNmtNejhGdFg3UlVmTU1GcjA1VUJ4TjdKamxiN2N1cmRSZ0xSSElmUzZXZFVwdko4Y3Y3UEp1ZHdxSW95UDZaVnBGZVVtbVlVb2lzRXVSZw?oc=5",
+      "date": "Wed, 25 Nov 2026 08:00:00 GMT",
+      "source": "The Times of Israel",
+      "confidence": "high"
+    },
+    {
       "entity": "Jon Ossoff",
       "stance": "",
       "title": "The rise of Ossoff and Rubio means Jewish voters may get the 2028 presidential candidates they want - The Forward",
@@ -858,33 +903,6 @@
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVDdPRlpmYWwzdTVNWUVURHRCNVBEUTR2TTVkWkloanN5djUtb0pKbVNyTmNoa2pvTHlSdGpEdjFXMDlrREo0bnFhbXZBUUdQWlk5Z01qUk16UnE5SGVILWdBMjJjeTQ3RGFoSHRWcWVzUWRQTGlqZFpycmNVSmszcmgtTDZZRE9PTDVVNQ?oc=5",
       "date": "Wed, 25 Nov 2026 08:00:00 GMT",
       "source": "The New York Times",
-      "confidence": "high"
-    },
-    {
-      "entity": "Pramila Jayapal",
-      "stance": "",
-      "title": "'We need to stop the war in Iran': US Congresswoman Pramila Jayapal - Tête à tête - France 24",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOakM5REJuN2M0NTl1eEw4alFiU1pFWk15NHZGdE95N1ZDOWppQWd6TlI4QnBRbEQwVzYwd25SLTZEalNVbTRHYlVoVm5aWE42aEc0ZVoycHcxRlFMbDRyRHZnTlpDa0RCVldaYWtnMlc2dnFZOVhXd2R1cnJoczdaelNZdjZtcnJpTW53RWxTZDFiODdUbk5aRjZ6b0dNX2FyUVg0UXhVbkZZdWNfY2hpenRwQ2pMYkNsZnNORGpjWGlndGI5RklWM1luNE9MTkVzbDdr?oc=5",
-      "date": "Wed, 25 Nov 2026 08:00:00 GMT",
-      "source": "France 24",
-      "confidence": "high"
-    },
-    {
-      "entity": "Robby Soave",
-      "stance": "",
-      "title": "What?! Cenk Uygur blames Israel for Jensen Huang debacle: Robby Soave | RISING - The Hill",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbnAtZ3hnaV9qZjk4ZDFmV2pKN2c2dW1hTGt3UzRRUlNCNmtYaGRTcG5DOGVOTmFDM1B6T3pZUDFHazAyNzdiNkNPd0EtU1JvOXhBdm1TU2w0RjVQWm5WdGlLd0w2MVVUbEVuMVBMV1pqckdtRFNNTEYyUkkxOFA4VmJabzM2eVNjOVVZcWJRcGkxYnhYbnB5Z0gyY2lKNEtOUWFFbXNzZEpvdm5vY1E?oc=5",
-      "date": "Wed, 25 Nov 2026 08:00:00 GMT",
-      "source": "The Hill",
-      "confidence": "high"
-    },
-    {
-      "entity": "Steny Hoyer",
-      "stance": "",
-      "title": "Herzog to honor veteran Democratic lawmaker Steny Hoyer, Jewish communal leaders with Presidential Medal - The Times of Israel",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQb0x4WHkwRDlwc0w4M1BFc3dZcXJwT3g1amhKb25zR3JzT1pTaDJVcjFpVjBFS25IUW5zM25XZ3pBVnh6eVAzVzBwcFNXYTdLQm5VbDJQV1RKYmptdUkxMUlJNU9HSjFqT2RIdEVSbjlOUm5SN0lqX2h6VUVROGw3MW5kU2tUMVo2UlEyQkhPbGxYSjcwNmtNejhGdFg3UlVmTU1GcjA1VUJ4TjdKamxiN2N1cmRSZ0xSSElmUzZXZFVwdko4Y3Y3UEp1ZHdxSW95UDZaVnBGZVVtbVlVb2lzRXVSZw?oc=5",
-      "date": "Wed, 25 Nov 2026 08:00:00 GMT",
-      "source": "The Times of Israel",
       "confidence": "high"
     },
     {
@@ -930,15 +948,6 @@
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPazNVSUxPbUpvX25VdktNYnBSNmM2Y2lwZTdqcVFQampWdmtfLXFpUlZySlJxa284NUpuaGZJbXYwWDRLNUVia2RfaW5CM2hObUNhR2NVZXB4X2dVMWhRQng4X3ZPOFZDYU1teDJNeWJtZW9lOFZsZVpzU1B4R2MtNjJTQzNzX1Zqb0x3TUpjVW8?oc=5",
       "date": "Wed, 25 Nov 2026 02:40:28 GMT",
       "source": "Traders Union",
-      "confidence": "high"
-    },
-    {
-      "entity": "Myron Gaines",
-      "stance": "",
-      "title": "Watch: Pro-Israel advocate confronts Holocaust denier Myron Gaines at UCLA - Israel National News",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1jQVVQdWNqbGVZLUN2QnZPcEFoR3FDOVUtbjJIM1paTy1sd2Qtc3NuOF9Za0xZaDBneVhKcDlCMzZmX3lvWEd4Ukg4aENDY3JTQ2NmeDM0RVcyUQ?oc=5",
-      "date": "Wed, 25 Nov 2026 01:11:23 GMT",
-      "source": "Israel National News",
       "confidence": "high"
     },
     {
@@ -1074,15 +1083,6 @@
       "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8wY05UVmV3RS0tX092ZVRkMTRNYWg3d2pJSTEzNWo2SXlLejdUQkthT1lZRjNIRDRVZVRfNWRMQ0JNWUhlU1EteXpiM0pnclZZQmM2N1Q1dw?oc=5",
       "date": "Wed, 18 Nov 2026 08:00:00 GMT",
       "source": "The Jerusalem Post",
-      "confidence": "high"
-    },
-    {
-      "entity": "Shai Albrecht",
-      "stance": "pro",
-      "title": "The Rise of Antisemitism Since Oct 7: An Exclusive Interview with Shai Albrecht - The Times of Israel",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPOU5JMnFqU01SV3pQU1hkYmQ3LVk2aXpHbm9iMkV5VE9EYi01YzZhUFAtS3pwNV9XbWFFeU5fbE5BZXdBc0plVkRaMTcwa1pkZWZOWWJucXBkZ1FVOXZ3RTU1b1FlZWdnaE5CMXh4Z3dWcUU3ekF1ZkE1WFdCdFJCTGhKYWRNb3FQRUo5Wmp5N0JkMlhrZkVBQURFeE5oX3FYV2ZrRXg4MjN4RW9namVDeg?oc=5",
-      "date": "Wed, 18 Nov 2026 08:00:00 GMT",
-      "source": "The Times of Israel",
       "confidence": "high"
     }
   ]
