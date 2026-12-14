@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-13 05:07 UTC",
+  "generated": "2026-12-14 04:11 UTC",
   "monitored_total": 1250,
   "swept_this_run": 250,
-  "cursor": 1165,
+  "cursor": 165,
   "count": 120,
   "mentions": [
     {
@@ -735,15 +735,6 @@
       "confidence": "high"
     },
     {
-      "entity": "Alex Clark",
-      "stance": "pro",
-      "title": "Knowles and Clark Blame Iran War and \"Corporate Capture\" for GOP's 48-Seat Midterm Rout - BigGo Finance",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBLX0k0enJkdGdDRUVvN3lySkI2c1Y2WW5aZFV0cnJoYjRDb2VDOEtVbEtIYnBfeTd6U3ozZWluZUFxOEdlWHJobmk4ZFZDdmViaEM0bUNBQXBIVm8?oc=5",
-      "date": "Wed, 25 Nov 2026 16:08:00 GMT",
-      "source": "BigGo Finance",
-      "confidence": "high"
-    },
-    {
       "entity": "Brian Kilmeade",
       "stance": "",
       "title": "Fox News: Brian Kilmeade & Rachel Campos-Duffy Get Into Heated Clash Over Iran - TV Insider",
@@ -804,6 +795,15 @@
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSi1JWngwMGxlR3JMa1NfMTZuTHpFRmh5SExKbWk2Qnp3RzZoRW9rZTU5WWhUckJMTTJlZXl4UVVBWDdzSkNITWFFNkYwTUQ2eGtNSnlZek5kWjFkOWUyM0tfX0VmZVhGN2JqQWVpcWhISC1PVHJzRGVPQk03QkdfY0hfTTVtQ1dHenFGN3h5cUhQbHhnU2Fz?oc=5",
       "date": "Wed, 25 Nov 2026 11:00:00 GMT",
       "source": "National Review",
+      "confidence": "high"
+    },
+    {
+      "entity": "Alex Clark",
+      "stance": "pro",
+      "title": "Knowles and Clark Blame Iran War and \"Corporate Capture\" for GOP's 48-Seat Midterm Rout - BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBLX0k0enJkdGdDRUVvN3lySkI2c1Y2WW5aZFV0cnJoYjRDb2VDOEtVbEtIYnBfeTd6U3ozZWluZUFxOEdlWHJobmk4ZFZDdmViaEM0bUNBQXBIVm8?oc=5",
+      "date": "Wed, 25 Nov 2026 08:00:00 GMT",
+      "source": "BigGo Finance",
       "confidence": "high"
     },
     {
