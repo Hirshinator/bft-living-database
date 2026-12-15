@@ -1,4 +1,4 @@
-# Flywheel candidates — 2026-12-14 04:07 UTC
+# Flywheel candidates — 2026-12-15 10:34 UTC
 
 4 new candidate(s) surfaced from monitored channels, not yet in the database.
 Review, verify each on the record, then add. (Once added they drop off automatically.)
@@ -9,9 +9,8 @@ Review, verify each on the record, then add. (Once added they drop off automatic
 ### Abhijit Iyer Mitra — candidate ALLY (platformed by an ally channel)
 - [Stand Tall Israel] *Does Pakistan Secretly ADMIRE Israel? | Abhijit Iyer Mitra* (2026-12-13) — https://www.youtube.com/watch?v=sVeCfaM4N-g
 
-### Abhijit Iyer-Mitra — candidate ALLY (platformed by an ally channel)
-- [Stand Tall Israel] *Why Is Israel Singled Out? | Abhijit Iyer-Mitra* (2026-12-09) — https://www.youtube.com/shorts/rSo_NJXTkP4
-- [Stand Tall Israel] *The BUSINESS of Hating Israel… | Abhijit Iyer-Mitra* (2026-12-09) — https://www.youtube.com/watch?v=PAEW_w7JfSg
+### Bradley Birzer — candidate ALLY (platformed by an ally channel)
+- [Stand Tall Israel] *Without the Jews, There Would Be NO Western Civilization | Bradley Birzer* (2026-12-14) — https://www.youtube.com/watch?v=HHUSjAGh-fA
 
 ### Israel Friends — candidate ALLY (platformed by an ally channel)
 - [IsraelFriends] *Bridge the Ocean: A Live Symposium | Israel Friends* (2026-11-12) — https://www.youtube.com/watch?v=SnyY_zhnD4Q
