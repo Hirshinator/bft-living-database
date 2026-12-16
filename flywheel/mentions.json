@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-15 10:37 UTC",
+  "generated": "2026-12-16 06:23 UTC",
   "monitored_total": 1250,
   "swept_this_run": 250,
-  "cursor": 415,
+  "cursor": 665,
   "count": 120,
   "mentions": [
     {
@@ -798,6 +798,33 @@
       "confidence": "high"
     },
     {
+      "entity": "Cenk Uygur",
+      "stance": "",
+      "title": "Cenk Uygur blames Israel for Jensen Huang debacle — what?!? - The Hill",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNczhIcl9WQW1WV0NaMEZqVVd5U1JqQWY0QjZpZ25QenFQQVFJcU9QcFl2eHdzQm1mME54T08yQ1FucG1sY1hrajZhWjctWTBQUFpTYnBiOXlIR210dU9KNktmVE4yVlRMNlotSVpObTNvNE5tRTRDQ2tiTWR6akFDWG9USVpUb1XSAYwBQVVfeXFMTlRBdkNtNFRrX2thd2dZaXJINlBGS0xqTGVHSWpkTUpvdEd1LTdSbXlVcUlIdHVzeHA4X21sWGM3aE5CX2hoZ295UF9VT3NWN2R2VTBfQ2JvTHJKZmRhNFZSZV9DXzhiTlVmMElaRTVteDIwUUdhek5lay14NVBYNk1qb2FYX216Y2M4dXA?oc=5",
+      "date": "Wed, 25 Nov 2026 08:00:00 GMT",
+      "source": "The Hill",
+      "confidence": "high"
+    },
+    {
+      "entity": "Cenk Uygur",
+      "stance": "",
+      "title": "What?! Cenk Uygur blames Israel for Jensen Huang debacle: Robby Soave | RISING - The Hill",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbnAtZ3hnaV9qZjk4ZDFmV2pKN2c2dW1hTGt3UzRRUlNCNmtYaGRTcG5DOGVOTmFDM1B6T3pZUDFHazAyNzdiNkNPd0EtU1JvOXhBdm1TU2w0RjVQWm5WdGlLd0w2MVVUbEVuMVBMV1pqckdtRFNNTEYyUkkxOFA4VmJabzM2eVNjOVVZcWJRcGkxYnhYbnB5Z0gyY2lKNEtOUWFFbXNzZEpvdm5vY1E?oc=5",
+      "date": "Wed, 25 Nov 2026 08:00:00 GMT",
+      "source": "The Hill",
+      "confidence": "high"
+    },
+    {
+      "entity": "Chris Van Hollen",
+      "stance": "",
+      "title": "Van Hollen’s Challenge to Schumer Highlights Democratic Rift on Israel - The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVDdPRlpmYWwzdTVNWUVURHRCNVBEUTR2TTVkWkloanN5djUtb0pKbVNyTmNoa2pvTHlSdGpEdjFXMDlrREo0bnFhbXZBUUdQWlk5Z01qUk16UnE5SGVILWdBMjJjeTQ3RGFoSHRWcWVzUWRQTGlqZFpycmNVSmszcmgtTDZZRE9PTDVVNQ?oc=5",
+      "date": "Wed, 25 Nov 2026 08:00:00 GMT",
+      "source": "The New York Times",
+      "confidence": "high"
+    },
+    {
       "entity": "Alex Clark",
       "stance": "pro",
       "title": "Knowles and Clark Blame Iran War and \"Corporate Capture\" for GOP's 48-Seat Midterm Rout - BigGo Finance",
@@ -885,24 +912,6 @@
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaFYtR2ZXbDB6VGRoem4wc0VhbC1Cb1BGaGY0LXBGT3p4TGx2RU14TmlnN012YzJteDRsdE9FQ0cydndoTWtsLTVlZ1dVYjNzYkpkWFRsLThrazVzd2FtczJSY01SR0Y4Vi03N015ZnFMbFNiVk9oNnp2bjB6SGxUVm5LYTFMZE0yZ1hmakJSREZtU2J0b21ic3JheFJxemQ1T082VE1tX2trMGpTdFBjcEY2VUd2djNTTF9KVFZua9IBxAFBVV95cUxQM3lkOGppbEtoam9Ccnd0UmUtbkM2NXZKdExzRzgyN3F1QTdZTEJqa081QWU1X3BVbXFrVVN1M1VFRVNjc0JLSFplU05Pb3lTWGY1Tmdoa3N0T01OS1VWUm10LVdCTERVY2liaFdyZDJuZHB3VWIyN1FHRXU3ZGEyd0UwWmRzU2ptNHpuN0hwRy1Ia1lTcl81TjdZZDVxNk5mVjJNQXpDdkFyNFlrbnFyX1lxNURzLXBxRnZTZU5wRFVQVWxx?oc=5",
       "date": "Wed, 25 Nov 2026 08:00:00 GMT",
       "source": "The Times of Israel",
-      "confidence": "high"
-    },
-    {
-      "entity": "Cenk Uygur",
-      "stance": "",
-      "title": "Cenk Uygur blames Israel for Jensen Huang debacle — what?!? - The Hill",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNczhIcl9WQW1WV0NaMEZqVVd5U1JqQWY0QjZpZ25QenFQQVFJcU9QcFl2eHdzQm1mME54T08yQ1FucG1sY1hrajZhWjctWTBQUFpTYnBiOXlIR210dU9KNktmVE4yVlRMNlotSVpObTNvNE5tRTRDQ2tiTWR6akFDWG9USVpUb1XSAYwBQVVfeXFMTlRBdkNtNFRrX2thd2dZaXJINlBGS0xqTGVHSWpkTUpvdEd1LTdSbXlVcUlIdHVzeHA4X21sWGM3aE5CX2hoZ295UF9VT3NWN2R2VTBfQ2JvTHJKZmRhNFZSZV9DXzhiTlVmMElaRTVteDIwUUdhek5lay14NVBYNk1qb2FYX216Y2M4dXA?oc=5",
-      "date": "Wed, 25 Nov 2026 08:00:00 GMT",
-      "source": "The Hill",
-      "confidence": "high"
-    },
-    {
-      "entity": "Chris Van Hollen",
-      "stance": "",
-      "title": "Van Hollen’s Challenge to Schumer Highlights Democratic Rift on Israel - The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVDdPRlpmYWwzdTVNWUVURHRCNVBEUTR2TTVkWkloanN5djUtb0pKbVNyTmNoa2pvTHlSdGpEdjFXMDlrREo0bnFhbXZBUUdQWlk5Z01qUk16UnE5SGVILWdBMjJjeTQ3RGFoSHRWcWVzUWRQTGlqZFpycmNVSmszcmgtTDZZRE9PTDVVNQ?oc=5",
-      "date": "Wed, 25 Nov 2026 08:00:00 GMT",
-      "source": "The New York Times",
       "confidence": "high"
     },
     {
@@ -1074,15 +1083,6 @@
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZk4zUUttR2s1YjFpajUwV1dPOE81MGM1TTNVeEpsd1BUMU5IQ0ZGczNFWnF1ZjdqX05tS3VmZTN3VHFUQnRLdWtJZG1TVmw3M1dQT2NMQnVJWVRxQVVjRVNKaThMcUJHelV3MjJmeXRnYi1UNE9send4aG44b3Bjc2NoMXVSVkdIbnIyQmVLM0Zwa0U2UzYyOGZtd2JZdEpPOHJtV2hJN0pfWGFJY0ozWDhzdWNGbXBKQjNNaQ?oc=5",
       "date": "Wed, 23 Sep 2026 14:13:56 GMT",
       "source": "CAIR",
-      "confidence": "high"
-    },
-    {
-      "entity": "Rabbi Tovia Singer",
-      "stance": "pro",
-      "title": "Israel's missionary problem a 'stage four cancer,' counter-missionary rabbi Tovia Singer says - The Jerusalem Post",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8wY05UVmV3RS0tX092ZVRkMTRNYWg3d2pJSTEzNWo2SXlLejdUQkthT1lZRjNIRDRVZVRfNWRMQ0JNWUhlU1EteXpiM0pnclZZQmM2N1Q1dw?oc=5",
-      "date": "Wed, 18 Nov 2026 08:00:00 GMT",
-      "source": "The Jerusalem Post",
       "confidence": "high"
     }
   ]
