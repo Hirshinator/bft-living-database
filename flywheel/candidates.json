@@ -1,33 +1,7 @@
 {
-  "generated": "2026-12-16 06:19 UTC",
-  "count": 4,
+  "generated": "2026-12-16 21:31 UTC",
+  "count": 3,
   "candidates": [
-    {
-      "name": "Abhijit Chavda",
-      "orientation": "ally",
-      "signal": "candidate ALLY (platformed by an ally channel)",
-      "sources": [
-        {
-          "channel": "Stand Tall Israel",
-          "title": "Why India Stands With ISRAEL While the West Turns Against It | Abhijit Chavda",
-          "date": "2026-12-13",
-          "link": "https://www.youtube.com/watch?v=oB0esJRZ6pY"
-        }
-      ]
-    },
-    {
-      "name": "Abhijit Iyer Mitra",
-      "orientation": "ally",
-      "signal": "candidate ALLY (platformed by an ally channel)",
-      "sources": [
-        {
-          "channel": "Stand Tall Israel",
-          "title": "Does Pakistan Secretly ADMIRE Israel? | Abhijit Iyer Mitra",
-          "date": "2026-12-13",
-          "link": "https://www.youtube.com/watch?v=sVeCfaM4N-g"
-        }
-      ]
-    },
     {
       "name": "Bradley Birzer",
       "orientation": "ally",
@@ -38,6 +12,19 @@
           "title": "Without the Jews, There Would Be NO Western Civilization | Bradley Birzer",
           "date": "2026-12-14",
           "link": "https://www.youtube.com/watch?v=HHUSjAGh-fA"
+        }
+      ]
+    },
+    {
+      "name": "Humza Yousaf",
+      "orientation": "hostile",
+      "signal": "candidate HOSTILE / check orientation (boosted by a hostile channel)",
+      "sources": [
+        {
+          "channel": "Owen Jones",
+          "title": "The Western Leader Who Refused To Back Israel’s Genocide – Humza Yousaf",
+          "date": "2026-12-16",
+          "link": "https://www.youtube.com/watch?v=AF2KyIwpi48"
         }
       ]
     },
