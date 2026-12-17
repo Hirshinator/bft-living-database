@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-16 21:35 UTC",
+  "generated": "2026-12-17 18:16 UTC",
   "monitored_total": 1250,
   "swept_this_run": 250,
-  "cursor": 915,
+  "cursor": 1165,
   "count": 120,
   "mentions": [
     {
@@ -1077,12 +1077,12 @@
       "confidence": "high"
     },
     {
-      "entity": "Josh Shapiro",
+      "entity": "PragerU",
       "stance": "",
-      "title": "Jewish Leaders Praise Gov. Shapiro for Opting in to FSTC - Philadelphia Jewish Exponent",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQmx3QW4zQmwwZzBJQ2R5M1RoczJ0TklIdmFRYmVfOERHSmNWZlRUbVNKNjNtd3FUQXdZbjhvSlBoZFRQeW5Ea2dLUGw5MjFyNmdOMmxCWWZWVV9sY2duOXJYX3lFTmxFTG0xLVZMNS1oemx1WnFCQ0QwUmp0eW00bGhLTG5BOHg5dmg4?oc=5",
-      "date": "Wed, 16 Dec 2026 21:23:56 GMT",
-      "source": "Philadelphia Jewish Exponent",
+      "title": "After October 7: Choosing Marriage and Building a Life of Purpose I Eliya Cohen and Ziv Abud Cohen | PragerU - Howl.Link",
+      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBOeWc4Q0xXeFN1ZmJ1TFp3SEdCM1dfek5JWTZiaU1wbDAyVnBXNVJ4LXZKWDF6aXk2OU5v?oc=5",
+      "date": "Wed, 16 Dec 2026 22:25:05 GMT",
+      "source": "Howl.Link",
       "confidence": "high"
     }
   ]

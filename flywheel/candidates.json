@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-16 21:31 UTC",
-  "count": 3,
+  "generated": "2026-12-17 18:12 UTC",
+  "count": 4,
   "candidates": [
     {
       "name": "Bradley Birzer",
@@ -22,7 +22,7 @@
       "sources": [
         {
           "channel": "Owen Jones",
-          "title": "The Western Leader Who Refused To Back Israel’s Genocide – Humza Yousaf",
+          "title": "A Reckoning Is Coming Over Gaza – Humza Yousaf",
           "date": "2026-12-16",
           "link": "https://www.youtube.com/watch?v=AF2KyIwpi48"
         }
@@ -44,6 +44,19 @@
           "title": "From the streets of Israel | Israel Friends",
           "date": "2026-10-06",
           "link": "https://www.youtube.com/watch?v=kM4MvLCKoKE"
+        }
+      ]
+    },
+    {
+      "name": "Pastor Scott Thomas",
+      "orientation": "ally",
+      "signal": "candidate ALLY (platformed by an ally channel)",
+      "sources": [
+        {
+          "channel": "Stand Tall Israel",
+          "title": "The Church Is Making a TERRIBLE Mistake About Israel | Pastor Scott Thomas",
+          "date": "2026-12-17",
+          "link": "https://www.youtube.com/watch?v=56-GgPDK4EU"
         }
       ]
     }
