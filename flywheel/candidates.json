@@ -1,7 +1,20 @@
 {
-  "generated": "2026-12-19 17:27 UTC",
-  "count": 3,
+  "generated": "2026-12-20 17:36 UTC",
+  "count": 5,
   "candidates": [
+    {
+      "name": "Danny Burmawi",
+      "orientation": "ally",
+      "signal": "candidate ALLY (platformed by an ally channel)",
+      "sources": [
+        {
+          "channel": "Stand Tall Israel",
+          "title": "Why the World NEEDS to Blame Israel | Danny Burmawi",
+          "date": "2026-12-20",
+          "link": "https://www.youtube.com/watch?v=CNxTL0nBhFw"
+        }
+      ]
+    },
     {
       "name": "Humza Yousaf",
       "orientation": "hostile",
@@ -44,6 +57,19 @@
           "title": "The TRUTH About Israel… | Pastor Scott Thomas",
           "date": "2026-12-17",
           "link": "https://www.youtube.com/shorts/hfg-xHPVh_Q"
+        }
+      ]
+    },
+    {
+      "name": "Trump Explodes",
+      "orientation": "hostile",
+      "signal": "candidate HOSTILE / check orientation (boosted by a hostile channel)",
+      "sources": [
+        {
+          "channel": "The Jimmy Dore Show",
+          "title": "Veto Overridden — Trump Explodes",
+          "date": "2026-12-19",
+          "link": "https://www.youtube.com/watch?v=cgonlCuLaZg"
         }
       ]
     }
