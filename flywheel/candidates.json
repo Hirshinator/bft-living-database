@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-21 21:27 UTC",
-  "count": 5,
+  "generated": "2026-12-22 19:49 UTC",
+  "count": 7,
   "candidates": [
     {
       "name": "Dan Schueftan",
@@ -24,12 +24,6 @@
           "title": "Netanyahu’s LEGACY? | Dan Schueftan",
           "date": "2026-12-20",
           "link": "https://www.youtube.com/shorts/U9IsBcKahpM"
-        },
-        {
-          "channel": "Stand Tall Israel",
-          "title": "What Israel’s Prime Ministers Said OFF Camera | Dan Schueftan",
-          "date": "2026-12-20",
-          "link": "https://www.youtube.com/watch?v=u6Hb4Zza0AY"
         }
       ]
     },
@@ -43,18 +37,6 @@
           "title": "The TRUTH About Ana Kasparian… | Danny Burmawi",
           "date": "2026-12-20",
           "link": "https://www.youtube.com/shorts/JPiCLWCyqck"
-        },
-        {
-          "channel": "Stand Tall Israel",
-          "title": "He’s NEVER Been to Israel. So Why Does He Defend It? | Danny Burmawi",
-          "date": "2026-12-20",
-          "link": "https://www.youtube.com/shorts/X-PDOg13r-Q"
-        },
-        {
-          "channel": "Stand Tall Israel",
-          "title": "Why the World NEEDS to Blame Israel | Danny Burmawi",
-          "date": "2026-12-20",
-          "link": "https://www.youtube.com/watch?v=CNxTL0nBhFw"
         }
       ]
     },
@@ -78,6 +60,12 @@
       "sources": [
         {
           "channel": "IsraelFriends",
+          "title": "Matanya Farm: Where Animals, Nature & People Heal Together | Israel Friends",
+          "date": "2026-12-22",
+          "link": "https://www.youtube.com/watch?v=zO58uVFA3f0"
+        },
+        {
+          "channel": "IsraelFriends",
           "title": "Bridge the Ocean: A Live Symposium | Israel Friends",
           "date": "2026-11-12",
           "link": "https://www.youtube.com/watch?v=SnyY_zhnD4Q"
@@ -87,6 +75,32 @@
           "title": "From the streets of Israel | Israel Friends",
           "date": "2026-10-06",
           "link": "https://www.youtube.com/watch?v=kM4MvLCKoKE"
+        }
+      ]
+    },
+    {
+      "name": "Pastor Scott Thomas",
+      "orientation": "ally",
+      "signal": "candidate ALLY (platformed by an ally channel)",
+      "sources": [
+        {
+          "channel": "Stand Tall Israel",
+          "title": "Why a Florida Church Put Up 1,200 Israeli Flags | Pastor Scott Thomas",
+          "date": "2026-12-21",
+          "link": "https://www.youtube.com/shorts/DdSeP9HAlNc"
+        }
+      ]
+    },
+    {
+      "name": "The Unknown",
+      "orientation": "ally",
+      "signal": "candidate ALLY (platformed by an ally channel)",
+      "sources": [
+        {
+          "channel": "Stand Tall Israel",
+          "title": "🚨 Former Hamas Member Issues a Warning to Israel's New Government | The Unknown",
+          "date": "2026-12-20",
+          "link": "https://www.youtube.com/watch?v=Gorm-Hynmqc"
         }
       ]
     },
