@@ -1,45 +1,7 @@
 {
-  "generated": "2026-12-22 19:49 UTC",
-  "count": 7,
+  "generated": "2026-12-23 19:27 UTC",
+  "count": 6,
   "candidates": [
-    {
-      "name": "Dan Schueftan",
-      "orientation": "ally",
-      "signal": "candidate ALLY (platformed by an ally channel)",
-      "sources": [
-        {
-          "channel": "Stand Tall Israel",
-          "title": "I Told Golda Meir I’d Miss Her HYPOCRISY! | Dan Schueftan",
-          "date": "2026-12-21",
-          "link": "https://www.youtube.com/shorts/fwleYaRtE_g"
-        },
-        {
-          "channel": "Stand Tall Israel",
-          "title": "BEN-GURION Sent Me A Letter! | Dan Schueftan",
-          "date": "2026-12-20",
-          "link": "https://www.youtube.com/shorts/UNCAmIgCa7Y"
-        },
-        {
-          "channel": "Stand Tall Israel",
-          "title": "Netanyahu’s LEGACY? | Dan Schueftan",
-          "date": "2026-12-20",
-          "link": "https://www.youtube.com/shorts/U9IsBcKahpM"
-        }
-      ]
-    },
-    {
-      "name": "Danny Burmawi",
-      "orientation": "ally",
-      "signal": "candidate ALLY (platformed by an ally channel)",
-      "sources": [
-        {
-          "channel": "Stand Tall Israel",
-          "title": "The TRUTH About Ana Kasparian… | Danny Burmawi",
-          "date": "2026-12-20",
-          "link": "https://www.youtube.com/shorts/JPiCLWCyqck"
-        }
-      ]
-    },
     {
       "name": "Humza Yousaf",
       "orientation": "hostile",
@@ -79,6 +41,19 @@
       ]
     },
     {
+      "name": "Lucas Gage",
+      "orientation": "ally",
+      "signal": "candidate ALLY (platformed by an ally channel)",
+      "sources": [
+        {
+          "channel": "Stand Tall Israel",
+          "title": "LIVE: Former Anti-Israel Activist EXPOSES the Pro-Palestinian Movement | Lucas Gage",
+          "date": "2026-12-23",
+          "link": "https://www.youtube.com/watch?v=cbcaY6CLEDU"
+        }
+      ]
+    },
+    {
       "name": "Pastor Scott Thomas",
       "orientation": "ally",
       "signal": "candidate ALLY (platformed by an ally channel)",
@@ -99,7 +74,7 @@
         {
           "channel": "Stand Tall Israel",
           "title": "🚨 Former Hamas Member Issues a Warning to Israel's New Government | The Unknown",
-          "date": "2026-12-20",
+          "date": "2026-12-23",
           "link": "https://www.youtube.com/watch?v=Gorm-Hynmqc"
         }
       ]

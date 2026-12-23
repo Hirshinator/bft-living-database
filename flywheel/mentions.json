@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-22 19:53 UTC",
+  "generated": "2026-12-23 19:31 UTC",
   "monitored_total": 1250,
   "swept_this_run": 250,
-  "cursor": 1165,
+  "cursor": 165,
   "count": 120,
   "mentions": [
     {
@@ -1077,12 +1077,12 @@
       "confidence": "high"
     },
     {
-      "entity": "Greg Casar",
+      "entity": "Tucker Carlson",
       "stance": "",
-      "title": "Progressive caucus chair Casar calls for vote on Israel arms embargo in Dem-led Congress - Jewish Insider",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWTFBZXhsV0xUdXZqUm5yTmJBUGxYSlVuaUhOVXM1cVdybmhnNGwweTZvZ3VHZzR5Y1VFRHdCT3pZYlR4TW8zMlpfTjVzbFJLSTJJTmYtSWhnSExqZ2dwNWtqYmhKcGhTWFdFbG03bjJTVWJIWG96MUM5V05qdGo3MUdvQk1MRlU3SGNvUg?oc=5",
-      "date": "Wed, 16 Dec 2026 23:59:22 GMT",
-      "source": "Jewish Insider",
+      "title": "Tucker Carlson claims Hegseth pushed Eisenkot to launch new strikes on Iran - Ynetnews",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9YS2lWOXVCTmRsMXR5RHNJZGtpSDZsZXZlMmxyNTdQT3dXaVJQelNtZlhkRkUtclpxbDJhSk80WEw3LWpzWHVPa0VaSXRvN3FFOGZfWnJ3?oc=5",
+      "date": "Wed, 23 Dec 2026 12:26:34 GMT",
+      "source": "Ynetnews",
       "confidence": "high"
     }
   ]
