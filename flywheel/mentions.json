@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-23 19:31 UTC",
+  "generated": "2026-12-24 19:28 UTC",
   "monitored_total": 1250,
   "swept_this_run": 250,
-  "cursor": 165,
+  "cursor": 415,
   "count": 120,
   "mentions": [
     {
@@ -1077,12 +1077,12 @@
       "confidence": "high"
     },
     {
-      "entity": "Tucker Carlson",
+      "entity": "Angelina Jolie",
       "stance": "",
-      "title": "Tucker Carlson claims Hegseth pushed Eisenkot to launch new strikes on Iran - Ynetnews",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9YS2lWOXVCTmRsMXR5RHNJZGtpSDZsZXZlMmxyNTdQT3dXaVJQelNtZlhkRkUtclpxbDJhSk80WEw3LWpzWHVPa0VaSXRvN3FFOGZfWnJ3?oc=5",
-      "date": "Wed, 23 Dec 2026 12:26:34 GMT",
-      "source": "Ynetnews",
+      "title": "Working with Angelina Jolie was ‘horrible’, says Steven Berkoff - The Jewish Chronicle",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQTRRb296Qmc1VENORDdDdUpxYU5nLWRibExEUzJhZnVDOHpLcjI1MWQ0OU5JSHFIeWRRS29uOURyUjBDVGFyS0dhUGdLTXdzbkdOQkY0Q0hpWDlmZzNhNm52Q3NDay1zQ2xpMEtFd1phTVhNV1Q5ZlhpZWpGNjU1X2pmUGtYZUsyR2hUbGVBUERudFMzTWtPTXQ1YXo0WTZi?oc=5",
+      "date": "Wed, 23 Dec 2026 14:07:07 GMT",
+      "source": "The Jewish Chronicle",
       "confidence": "high"
     }
   ]

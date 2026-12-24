@@ -1,7 +1,20 @@
 {
-  "generated": "2026-12-23 19:27 UTC",
+  "generated": "2026-12-24 19:24 UTC",
   "count": 6,
   "candidates": [
+    {
+      "name": "According To Tucker",
+      "orientation": "hostile",
+      "signal": "candidate HOSTILE / check orientation (boosted by a hostile channel)",
+      "sources": [
+        {
+          "channel": "The Jimmy Dore Show",
+          "title": "Hegseth Pushes For MASSIVE ATTACKS On Iran’s Civilian Energy Infrastructure — According To Tucker",
+          "date": "2026-12-24",
+          "link": "https://www.youtube.com/watch?v=6i1MMIp6Bso"
+        }
+      ]
+    },
     {
       "name": "Humza Yousaf",
       "orientation": "hostile",
@@ -47,22 +60,15 @@
       "sources": [
         {
           "channel": "Stand Tall Israel",
-          "title": "LIVE: Former Anti-Israel Activist EXPOSES the Pro-Palestinian Movement | Lucas Gage",
-          "date": "2026-12-23",
-          "link": "https://www.youtube.com/watch?v=cbcaY6CLEDU"
-        }
-      ]
-    },
-    {
-      "name": "Pastor Scott Thomas",
-      "orientation": "ally",
-      "signal": "candidate ALLY (platformed by an ally channel)",
-      "sources": [
+          "title": "“I Caused These Problems” | Lucas Gage",
+          "date": "2026-12-24",
+          "link": "https://www.youtube.com/shorts/q6oJmWXt6II"
+        },
         {
           "channel": "Stand Tall Israel",
-          "title": "Why a Florida Church Put Up 1,200 Israeli Flags | Pastor Scott Thomas",
-          "date": "2026-12-21",
-          "link": "https://www.youtube.com/shorts/DdSeP9HAlNc"
+          "title": "LIVE: Former Anti-Israel Activist EXPOSES the Pro-Palestinian Movement | Lucas Gage",
+          "date": "2026-12-24",
+          "link": "https://www.youtube.com/watch?v=cbcaY6CLEDU"
         }
       ]
     },
@@ -73,9 +79,9 @@
       "sources": [
         {
           "channel": "Stand Tall Israel",
-          "title": "🚨 Former Hamas Member Issues a Warning to Israel's New Government | The Unknown",
-          "date": "2026-12-23",
-          "link": "https://www.youtube.com/watch?v=Gorm-Hynmqc"
+          "title": "🚨 Former Hamas Member WARNS Israel’s New Government | The Unknown",
+          "date": "2026-12-24",
+          "link": "https://www.youtube.com/watch?v=6GGKBNFjTLg"
         }
       ]
     },
