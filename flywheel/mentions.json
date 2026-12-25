@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-24 19:28 UTC",
+  "generated": "2026-12-25 19:15 UTC",
   "monitored_total": 1250,
   "swept_this_run": 250,
-  "cursor": 415,
+  "cursor": 665,
   "count": 120,
   "mentions": [
     {
@@ -1077,12 +1077,12 @@
       "confidence": "high"
     },
     {
-      "entity": "Angelina Jolie",
+      "entity": "Dana Loesch",
       "stance": "",
-      "title": "Working with Angelina Jolie was ‘horrible’, says Steven Berkoff - The Jewish Chronicle",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQTRRb296Qmc1VENORDdDdUpxYU5nLWRibExEUzJhZnVDOHpLcjI1MWQ0OU5JSHFIeWRRS29uOURyUjBDVGFyS0dhUGdLTXdzbkdOQkY0Q0hpWDlmZzNhNm52Q3NDay1zQ2xpMEtFd1phTVhNV1Q5ZlhpZWpGNjU1X2pmUGtYZUsyR2hUbGVBUERudFMzTWtPTXQ1YXo0WTZi?oc=5",
-      "date": "Wed, 23 Dec 2026 14:07:07 GMT",
-      "source": "The Jewish Chronicle",
+      "title": "Tucker vs. Hegseth: Who’s Telling the Truth About Iran? - The Dana Show with Dana Loesch – Politics & Culture Commentary - iHeart",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQYVZaNmtWOXFzaTVpRFRfRTY4b3dTc2s5aHI3LXk0ZVIzdDVzRDZzTXdiNkZtelc2b0JiVDhkVi1MQVJWeFZkbFdyajVaYkowZ2w2WlNaV092Wk96NmVYV0pIS3JtTEdpQkxRN3lqc2JCUHlnRW52ckpLWkFxQTFZMGhjdTRIZ1p0amh6dGZXT0xjalNXeXA3dEI5Ukt6LTdpX0dvUjFIcVNHYVRBb2c?oc=5",
+      "date": "Wed, 23 Dec 2026 23:59:52 GMT",
+      "source": "iHeart",
       "confidence": "high"
     }
   ]

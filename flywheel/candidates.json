@@ -1,7 +1,20 @@
 {
-  "generated": "2026-12-24 19:24 UTC",
+  "generated": "2026-12-25 19:12 UTC",
   "count": 6,
   "candidates": [
+    {
+      "name": "Abhijit Iyer Mitra",
+      "orientation": "ally",
+      "signal": "candidate ALLY (platformed by an ally channel)",
+      "sources": [
+        {
+          "channel": "Stand Tall Israel",
+          "title": "What India Sees in NETANYAHU That the West Doesn't | Abhijit Iyer Mitra",
+          "date": "2026-12-25",
+          "link": "https://www.youtube.com/watch?v=4z-iH551zcs"
+        }
+      ]
+    },
     {
       "name": "According To Tucker",
       "orientation": "hostile",
@@ -82,19 +95,6 @@
           "title": "🚨 Former Hamas Member WARNS Israel’s New Government | The Unknown",
           "date": "2026-12-24",
           "link": "https://www.youtube.com/watch?v=6GGKBNFjTLg"
-        }
-      ]
-    },
-    {
-      "name": "Trump Explodes",
-      "orientation": "hostile",
-      "signal": "candidate HOSTILE / check orientation (boosted by a hostile channel)",
-      "sources": [
-        {
-          "channel": "The Jimmy Dore Show",
-          "title": "Veto Overridden — Trump Explodes",
-          "date": "2026-12-19",
-          "link": "https://www.youtube.com/watch?v=cgonlCuLaZg"
         }
       ]
     }

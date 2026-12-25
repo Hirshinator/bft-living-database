@@ -1,7 +1,10 @@
-# Flywheel candidates — 2026-12-24 19:24 UTC
+# Flywheel candidates — 2026-12-25 19:12 UTC
 
 6 new candidate(s) surfaced from monitored channels, not yet in the database.
 Review, verify each on the record, then add. (Once added they drop off automatically.)
+
+### Abhijit Iyer Mitra — candidate ALLY (platformed by an ally channel)
+- [Stand Tall Israel] *What India Sees in NETANYAHU That the West Doesn't | Abhijit Iyer Mitra* (2026-12-25) — https://www.youtube.com/watch?v=4z-iH551zcs
 
 ### According To Tucker — candidate HOSTILE / check orientation (boosted by a hostile channel)
 - [The Jimmy Dore Show] *Hegseth Pushes For MASSIVE ATTACKS On Iran’s Civilian Energy Infrastructure — According To Tucker* (2026-12-24) — https://www.youtube.com/watch?v=6i1MMIp6Bso
@@ -20,6 +23,3 @@ Review, verify each on the record, then add. (Once added they drop off automatic
 
 ### The Unknown — candidate ALLY (platformed by an ally channel)
 - [Stand Tall Israel] *🚨 Former Hamas Member WARNS Israel’s New Government | The Unknown* (2026-12-24) — https://www.youtube.com/watch?v=6GGKBNFjTLg
-
-### Trump Explodes — candidate HOSTILE / check orientation (boosted by a hostile channel)
-- [The Jimmy Dore Show] *Veto Overridden — Trump Explodes* (2026-12-19) — https://www.youtube.com/watch?v=cgonlCuLaZg
