@@ -1,6 +1,6 @@
-# Flywheel candidates — 2026-12-25 19:12 UTC
+# Flywheel candidates — 2026-12-26 17:55 UTC
 
-6 new candidate(s) surfaced from monitored channels, not yet in the database.
+7 new candidate(s) surfaced from monitored channels, not yet in the database.
 Review, verify each on the record, then add. (Once added they drop off automatically.)
 
 ### Abhijit Iyer Mitra — candidate ALLY (platformed by an ally channel)
@@ -8,6 +8,9 @@ Review, verify each on the record, then add. (Once added they drop off automatic
 
 ### According To Tucker — candidate HOSTILE / check orientation (boosted by a hostile channel)
 - [The Jimmy Dore Show] *Hegseth Pushes For MASSIVE ATTACKS On Iran’s Civilian Energy Infrastructure — According To Tucker* (2026-12-24) — https://www.youtube.com/watch?v=6i1MMIp6Bso
+
+### Dan Schueftan — candidate ALLY (platformed by an ally channel)
+- [Stand Tall Israel] *Netanyahu Was RIGHT… So How Did HE Become the Problem? | Dan Schueftan* (2026-12-26) — https://www.youtube.com/watch?v=6QnID5DLkk8
 
 ### Humza Yousaf — candidate HOSTILE / check orientation (boosted by a hostile channel)
 - [Owen Jones] *A Reckoning Is Coming Over Gaza – Humza Yousaf* (2026-12-16) — https://www.youtube.com/watch?v=AF2KyIwpi48
