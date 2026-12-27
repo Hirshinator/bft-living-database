@@ -1,6 +1,6 @@
-# Flywheel candidates — 2026-12-26 17:55 UTC
+# Flywheel candidates — 2026-12-27 18:20 UTC
 
-7 new candidate(s) surfaced from monitored channels, not yet in the database.
+6 new candidate(s) surfaced from monitored channels, not yet in the database.
 Review, verify each on the record, then add. (Once added they drop off automatically.)
 
 ### Abhijit Iyer Mitra — candidate ALLY (platformed by an ally channel)
@@ -20,9 +20,5 @@ Review, verify each on the record, then add. (Once added they drop off automatic
 - [IsraelFriends] *Bridge the Ocean: A Live Symposium | Israel Friends* (2026-11-12) — https://www.youtube.com/watch?v=SnyY_zhnD4Q
 - [IsraelFriends] *From the streets of Israel | Israel Friends* (2026-10-06) — https://www.youtube.com/watch?v=kM4MvLCKoKE
 
-### Lucas Gage — candidate ALLY (platformed by an ally channel)
-- [Stand Tall Israel] *“I Caused These Problems” | Lucas Gage* (2026-12-24) — https://www.youtube.com/shorts/q6oJmWXt6II
-- [Stand Tall Israel] *LIVE: Former Anti-Israel Activist EXPOSES the Pro-Palestinian Movement | Lucas Gage* (2026-12-24) — https://www.youtube.com/watch?v=cbcaY6CLEDU
-
-### The Unknown — candidate ALLY (platformed by an ally channel)
-- [Stand Tall Israel] *🚨 Former Hamas Member WARNS Israel’s New Government | The Unknown* (2026-12-24) — https://www.youtube.com/watch?v=6GGKBNFjTLg
+### Mustapha Ezzarghani — candidate ALLY (platformed by an ally channel)
+- [Stand Tall Israel] *How One Little Girl Changed This Muslim Man’s View of Israel | Mustapha Ezzarghani* (2026-12-27) — https://www.youtube.com/watch?v=HP-ep-jFocg

@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-26 17:55 UTC",
-  "count": 7,
+  "generated": "2026-12-27 18:20 UTC",
+  "count": 6,
   "candidates": [
     {
       "name": "Abhijit Iyer Mitra",
@@ -80,34 +80,15 @@
       ]
     },
     {
-      "name": "Lucas Gage",
+      "name": "Mustapha Ezzarghani",
       "orientation": "ally",
       "signal": "candidate ALLY (platformed by an ally channel)",
       "sources": [
         {
           "channel": "Stand Tall Israel",
-          "title": "“I Caused These Problems” | Lucas Gage",
-          "date": "2026-12-24",
-          "link": "https://www.youtube.com/shorts/q6oJmWXt6II"
-        },
-        {
-          "channel": "Stand Tall Israel",
-          "title": "LIVE: Former Anti-Israel Activist EXPOSES the Pro-Palestinian Movement | Lucas Gage",
-          "date": "2026-12-24",
-          "link": "https://www.youtube.com/watch?v=cbcaY6CLEDU"
-        }
-      ]
-    },
-    {
-      "name": "The Unknown",
-      "orientation": "ally",
-      "signal": "candidate ALLY (platformed by an ally channel)",
-      "sources": [
-        {
-          "channel": "Stand Tall Israel",
-          "title": "🚨 Former Hamas Member WARNS Israel’s New Government | The Unknown",
-          "date": "2026-12-24",
-          "link": "https://www.youtube.com/watch?v=6GGKBNFjTLg"
+          "title": "How One Little Girl Changed This Muslim Man’s View of Israel | Mustapha Ezzarghani",
+          "date": "2026-12-27",
+          "link": "https://www.youtube.com/watch?v=HP-ep-jFocg"
         }
       ]
     }
