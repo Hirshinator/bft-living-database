@@ -1,16 +1,16 @@
-# Flywheel candidates — 2026-12-27 18:20 UTC
+# Flywheel candidates — 2026-12-28 23:11 UTC
 
 6 new candidate(s) surfaced from monitored channels, not yet in the database.
 Review, verify each on the record, then add. (Once added they drop off automatically.)
-
-### Abhijit Iyer Mitra — candidate ALLY (platformed by an ally channel)
-- [Stand Tall Israel] *What India Sees in NETANYAHU That the West Doesn't | Abhijit Iyer Mitra* (2026-12-25) — https://www.youtube.com/watch?v=4z-iH551zcs
 
 ### According To Tucker — candidate HOSTILE / check orientation (boosted by a hostile channel)
 - [The Jimmy Dore Show] *Hegseth Pushes For MASSIVE ATTACKS On Iran’s Civilian Energy Infrastructure — According To Tucker* (2026-12-24) — https://www.youtube.com/watch?v=6i1MMIp6Bso
 
 ### Dan Schueftan — candidate ALLY (platformed by an ally channel)
 - [Stand Tall Israel] *Netanyahu Was RIGHT… So How Did HE Become the Problem? | Dan Schueftan* (2026-12-26) — https://www.youtube.com/watch?v=6QnID5DLkk8
+
+### Dr. Pierre Kory — candidate HOSTILE / check orientation (boosted by a hostile channel)
+- [The Jimmy Dore Show] *Chlorine Dioxide: The Medicine They Tried to Ban | Dr. Pierre Kory* (2026-12-27) — https://www.youtube.com/watch?v=TClUZnorJxk
 
 ### Humza Yousaf — candidate HOSTILE / check orientation (boosted by a hostile channel)
 - [Owen Jones] *A Reckoning Is Coming Over Gaza – Humza Yousaf* (2026-12-16) — https://www.youtube.com/watch?v=AF2KyIwpi48
@@ -20,5 +20,5 @@ Review, verify each on the record, then add. (Once added they drop off automatic
 - [IsraelFriends] *Bridge the Ocean: A Live Symposium | Israel Friends* (2026-11-12) — https://www.youtube.com/watch?v=SnyY_zhnD4Q
 - [IsraelFriends] *From the streets of Israel | Israel Friends* (2026-10-06) — https://www.youtube.com/watch?v=kM4MvLCKoKE
 
-### Mustapha Ezzarghani — candidate ALLY (platformed by an ally channel)
-- [Stand Tall Israel] *How One Little Girl Changed This Muslim Man’s View of Israel | Mustapha Ezzarghani* (2026-12-27) — https://www.youtube.com/watch?v=HP-ep-jFocg
+### Scott Thomas — candidate ALLY (platformed by an ally channel)
+- [Stand Tall Israel] *Pastor Visits Israel. It Transformed His Life. | Scott Thomas* (2026-12-27) — https://www.youtube.com/watch?v=hnZFxf8RJtc

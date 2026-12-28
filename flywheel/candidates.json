@@ -1,20 +1,7 @@
 {
-  "generated": "2026-12-27 18:20 UTC",
+  "generated": "2026-12-28 23:11 UTC",
   "count": 6,
   "candidates": [
-    {
-      "name": "Abhijit Iyer Mitra",
-      "orientation": "ally",
-      "signal": "candidate ALLY (platformed by an ally channel)",
-      "sources": [
-        {
-          "channel": "Stand Tall Israel",
-          "title": "What India Sees in NETANYAHU That the West Doesn't | Abhijit Iyer Mitra",
-          "date": "2026-12-25",
-          "link": "https://www.youtube.com/watch?v=4z-iH551zcs"
-        }
-      ]
-    },
     {
       "name": "According To Tucker",
       "orientation": "hostile",
@@ -38,6 +25,19 @@
           "title": "Netanyahu Was RIGHT… So How Did HE Become the Problem? | Dan Schueftan",
           "date": "2026-12-26",
           "link": "https://www.youtube.com/watch?v=6QnID5DLkk8"
+        }
+      ]
+    },
+    {
+      "name": "Dr. Pierre Kory",
+      "orientation": "hostile",
+      "signal": "candidate HOSTILE / check orientation (boosted by a hostile channel)",
+      "sources": [
+        {
+          "channel": "The Jimmy Dore Show",
+          "title": "Chlorine Dioxide: The Medicine They Tried to Ban | Dr. Pierre Kory",
+          "date": "2026-12-27",
+          "link": "https://www.youtube.com/watch?v=TClUZnorJxk"
         }
       ]
     },
@@ -80,15 +80,15 @@
       ]
     },
     {
-      "name": "Mustapha Ezzarghani",
+      "name": "Scott Thomas",
       "orientation": "ally",
       "signal": "candidate ALLY (platformed by an ally channel)",
       "sources": [
         {
           "channel": "Stand Tall Israel",
-          "title": "How One Little Girl Changed This Muslim Man’s View of Israel | Mustapha Ezzarghani",
+          "title": "Pastor Visits Israel. It Transformed His Life. | Scott Thomas",
           "date": "2026-12-27",
-          "link": "https://www.youtube.com/watch?v=HP-ep-jFocg"
+          "link": "https://www.youtube.com/watch?v=hnZFxf8RJtc"
         }
       ]
     }
