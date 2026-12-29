@@ -1,33 +1,7 @@
 {
-  "generated": "2026-12-28 23:11 UTC",
-  "count": 6,
+  "generated": "2026-12-29 20:37 UTC",
+  "count": 7,
   "candidates": [
-    {
-      "name": "According To Tucker",
-      "orientation": "hostile",
-      "signal": "candidate HOSTILE / check orientation (boosted by a hostile channel)",
-      "sources": [
-        {
-          "channel": "The Jimmy Dore Show",
-          "title": "Hegseth Pushes For MASSIVE ATTACKS On Iran’s Civilian Energy Infrastructure — According To Tucker",
-          "date": "2026-12-24",
-          "link": "https://www.youtube.com/watch?v=6i1MMIp6Bso"
-        }
-      ]
-    },
-    {
-      "name": "Dan Schueftan",
-      "orientation": "ally",
-      "signal": "candidate ALLY (platformed by an ally channel)",
-      "sources": [
-        {
-          "channel": "Stand Tall Israel",
-          "title": "Netanyahu Was RIGHT… So How Did HE Become the Problem? | Dan Schueftan",
-          "date": "2026-12-26",
-          "link": "https://www.youtube.com/watch?v=6QnID5DLkk8"
-        }
-      ]
-    },
     {
       "name": "Dr. Pierre Kory",
       "orientation": "hostile",
@@ -38,6 +12,19 @@
           "title": "Chlorine Dioxide: The Medicine They Tried to Ban | Dr. Pierre Kory",
           "date": "2026-12-27",
           "link": "https://www.youtube.com/watch?v=TClUZnorJxk"
+        }
+      ]
+    },
+    {
+      "name": "Full Dallas Event",
+      "orientation": "ally",
+      "signal": "candidate ALLY (platformed by an ally channel)",
+      "sources": [
+        {
+          "channel": "Stand Tall Israel",
+          "title": "Mosab Hassan Yousef Issues a Chilling Warning to America | Full Dallas Event",
+          "date": "2026-12-29",
+          "link": "https://www.youtube.com/watch?v=58cBb5gwT4c"
         }
       ]
     },
@@ -80,6 +67,19 @@
       ]
     },
     {
+      "name": "Khaled Hassan",
+      "orientation": "ally",
+      "signal": "candidate ALLY (platformed by an ally channel)",
+      "sources": [
+        {
+          "channel": "Stand Tall Israel",
+          "title": "He Left Islam and Became Jewish. It Cost Him Everything. | Khaled Hassan",
+          "date": "2026-12-29",
+          "link": "https://www.youtube.com/watch?v=xScmAOzglrA"
+        }
+      ]
+    },
+    {
       "name": "Scott Thomas",
       "orientation": "ally",
       "signal": "candidate ALLY (platformed by an ally channel)",
@@ -89,6 +89,19 @@
           "title": "Pastor Visits Israel. It Transformed His Life. | Scott Thomas",
           "date": "2026-12-27",
           "link": "https://www.youtube.com/watch?v=hnZFxf8RJtc"
+        }
+      ]
+    },
+    {
+      "name": "Yechiel Jacobs",
+      "orientation": "ally",
+      "signal": "candidate ALLY (platformed by an ally channel)",
+      "sources": [
+        {
+          "channel": "StandWithUs",
+          "title": "Fighting Antisemitism One Joke at a Time | Yechiel Jacobs",
+          "date": "2026-12-29",
+          "link": "https://www.youtube.com/watch?v=3cu8X6l7HhQ"
         }
       ]
     }
