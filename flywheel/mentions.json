@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-29 20:41 UTC",
+  "generated": "2026-12-30 23:43 UTC",
   "monitored_total": 1250,
   "swept_this_run": 250,
-  "cursor": 415,
+  "cursor": 665,
   "count": 120,
   "mentions": [
     {
@@ -327,6 +327,33 @@
       "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQODFPMDJ5enlVbTc1WFAtT2VKSkhEbGNrTmNxaW9NZnVfaTItcUEzN1o3ZjZNci1GamQ5ckFhdGRVNUtIMkFUZlY5VkY3b3EyQXJpSGJ5ZFZ2cmVsWVBseUxNRWFwTnZDc1dTdjNZems5blNhVXVmc0c0Y1gyc1BaLVF6a2w0R1lDbE9COWlwei1IM2RaUWVLSEVka0VXQnVFVFRmQlJMV3VfMXlhWXpjNVFqZlktLXNGVGFCaE5wZmZzd1hTczZ6MXdhck5vTlJMU0RxR2NEZHk?oc=5",
       "date": "Wed, 30 Sep 2026 01:40:43 GMT",
       "source": "Senator Steve Daines (.gov)",
+      "confidence": "high"
+    },
+    {
+      "entity": "Greta Thunberg",
+      "stance": "",
+      "title": "Greta Thunberg backs Cuba in latest act of sympathy for the far-Left after switching climate change for Gaza - Daily Mail",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPWFVKMkZYZGF6X1pYdVBodWEzaGhOclRzN1RzeWZSdkV1SmZlaWhwM2pmNU5FMktmZUtnTnpVREF2VmZlX0VkYW9HRnFKWFhua2VNc1h1STFlTEowZjQtM0JFc1UzcEw1MXR6cWtDVEJrcHZFUXl1clpqUS16SlZDcEI4b1VURTZQT04zNXZ2bDNQdVZIWHFEMkhGMF9xY3B6cU85NXNnQXZFY19ZemFtWGJyeFpRMDhRd3YyNlJCbXBGeXRNcjk3ZEk3T2I1OVZTOWJ3?oc=5",
+      "date": "Wed, 30 Dec 2026 12:09:26 GMT",
+      "source": "Daily Mail",
+      "confidence": "high"
+    },
+    {
+      "entity": "Ben Shapiro",
+      "stance": "",
+      "title": "Ben Shapiro. . What Every Non-Jewish Guest Feels at Shabbat Dinner - Facebook",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNXROVWRCUi0yMjEweUlBSURZREZfVlc3YlI0WWE0NmZjMXJHTlBFSURfc3hJTExqYkpfS0FMd0FMM096ZXJNVHRBX3hsRlZzbU1xZ3RKVDYya3lQSUd3NVlSR0hBRE1sVU1pRVlpZFJYVVJhUlZnNnpJTDZpejV6TkFseG5jWUVQbXhkZDRwNGxVZE9Sald0LWxnUEJmdUNBTDFKcXpGMXhVeEtZZkdPZzhiamVVSGpvRzZFdw?oc=5",
+      "date": "Wed, 30 Dec 2026 04:59:11 GMT",
+      "source": "Facebook",
+      "confidence": "high"
+    },
+    {
+      "entity": "Daily Wire",
+      "stance": "",
+      "title": "WATCH: U.S. Sanctions Leave Iran’s Revolutionary Guard Scrambling To Get Home - The Daily Wire",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMGlURWs3UTVlYWk5cy15NkJaU01WTHpENWtnSUlSbEdRa1QyLUV5U2JubVJaNjRpbEpzRDZSZmVtd25xOUJwZmVaS29JbVJBS1I2TGNYVEZGb0ExcDNvUU9CSC1DYnlXM09zeEVwUEJiZnEtWGFHeFlvQW1rUXdvb1ZEc3NWY1dZandqZ1JBR0NkN2NQYlhJ?oc=5",
+      "date": "Wed, 30 Dec 2026 01:26:33 GMT",
+      "source": "The Daily Wire",
       "confidence": "high"
     },
     {
@@ -1056,33 +1083,6 @@
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRjRaT1dBU1MtTzBzQjN3MnVzN3NwRVY4Sk1PY3JuTEdMR2hGUDM5MWlSdEs4ajJtVkN4bDNNM0xiMVNlOUx3MzYwYmlNWjdjeThyeGZNZkQ1UWotT2RIZkRiMlVNb1d0dzZrWlFVMk56VXVQcEE1UDhVRjlLVXctTWR0LXY5aGFxZmZNQ1BPalRJMHZaSzRBaGRmQWtvOVpY?oc=5",
       "date": "Wed, 23 Sep 2026 14:15:28 GMT",
       "source": "FOX News Radio",
-      "confidence": "high"
-    },
-    {
-      "entity": "Mark Kelly",
-      "stance": "",
-      "title": "Sen. Mark Kelly talks fuel prices, War in Iran - Yahoo",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBna0tsSGNydGlwaC1rRzBfYXlnUjhoZDh2MDRWUVF1M3FmaFVEZ1RfdEo1NlJjSkFnT3pjemw3TEN3SkxFZ2w4RFR5Y3FPemFCRS1BSWQxeVdTOWVrUDJCZHI1eERzMEN0SXNSaWJqLWY0VTBCUHI1NzJRdzh3LTA?oc=5",
-      "date": "Wed, 23 Sep 2026 14:14:19 GMT",
-      "source": "Yahoo",
-      "confidence": "high"
-    },
-    {
-      "entity": "Chris Van Hollen",
-      "stance": "",
-      "title": "CAIR Welcomes Sen. Van Hollen’s Rejection of Netanyahu’s Lies, Defense of Mayor Mamdani - CAIR",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZk4zUUttR2s1YjFpajUwV1dPOE81MGM1TTNVeEpsd1BUMU5IQ0ZGczNFWnF1ZjdqX05tS3VmZTN3VHFUQnRLdWtJZG1TVmw3M1dQT2NMQnVJWVRxQVVjRVNKaThMcUJHelV3MjJmeXRnYi1UNE9send4aG44b3Bjc2NoMXVSVkdIbnIyQmVLM0Zwa0U2UzYyOGZtd2JZdEpPOHJtV2hJN0pfWGFJY0ozWDhzdWNGbXBKQjNNaQ?oc=5",
-      "date": "Wed, 23 Sep 2026 14:13:56 GMT",
-      "source": "CAIR",
-      "confidence": "high"
-    },
-    {
-      "entity": "Dana Loesch",
-      "stance": "",
-      "title": "Tucker vs. Hegseth: Who’s Telling the Truth About Iran? - The Dana Show with Dana Loesch – Politics & Culture Commentary - iHeart",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQYVZaNmtWOXFzaTVpRFRfRTY4b3dTc2s5aHI3LXk0ZVIzdDVzRDZzTXdiNkZtelc2b0JiVDhkVi1MQVJWeFZkbFdyajVaYkowZ2w2WlNaV092Wk96NmVYV0pIS3JtTEdpQkxRN3lqc2JCUHlnRW52ckpLWkFxQTFZMGhjdTRIZ1p0amh6dGZXT0xjalNXeXA3dEI5Ukt6LTdpX0dvUjFIcVNHYVRBb2c?oc=5",
-      "date": "Wed, 23 Dec 2026 23:59:52 GMT",
-      "source": "iHeart",
       "confidence": "high"
     }
   ]

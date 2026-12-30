@@ -1,7 +1,20 @@
 {
-  "generated": "2026-12-29 20:37 UTC",
-  "count": 7,
+  "generated": "2026-12-30 23:39 UTC",
+  "count": 8,
   "candidates": [
+    {
+      "name": "Comedian Yechiel Jacobs",
+      "orientation": "ally",
+      "signal": "candidate ALLY (platformed by an ally channel)",
+      "sources": [
+        {
+          "channel": "StandWithUs",
+          "title": "From First Video to Fighting Hate With Humor | Comedian Yechiel Jacobs",
+          "date": "2026-12-30",
+          "link": "https://www.youtube.com/watch?v=Lht4xpdWSj0"
+        }
+      ]
+    },
     {
       "name": "Dr. Pierre Kory",
       "orientation": "hostile",
@@ -22,7 +35,7 @@
       "sources": [
         {
           "channel": "Stand Tall Israel",
-          "title": "Mosab Hassan Yousef Issues a Chilling Warning to America | Full Dallas Event",
+          "title": "Mosab Hassan Yousef Warns America: Before It's Too Late… | Full Dallas Event",
           "date": "2026-12-29",
           "link": "https://www.youtube.com/watch?v=58cBb5gwT4c"
         }

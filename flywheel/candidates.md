@@ -1,13 +1,16 @@
-# Flywheel candidates — 2026-12-29 20:37 UTC
+# Flywheel candidates — 2026-12-30 23:39 UTC
 
-7 new candidate(s) surfaced from monitored channels, not yet in the database.
+8 new candidate(s) surfaced from monitored channels, not yet in the database.
 Review, verify each on the record, then add. (Once added they drop off automatically.)
+
+### Comedian Yechiel Jacobs — candidate ALLY (platformed by an ally channel)
+- [StandWithUs] *From First Video to Fighting Hate With Humor | Comedian Yechiel Jacobs* (2026-12-30) — https://www.youtube.com/watch?v=Lht4xpdWSj0
 
 ### Dr. Pierre Kory — candidate HOSTILE / check orientation (boosted by a hostile channel)
 - [The Jimmy Dore Show] *Chlorine Dioxide: The Medicine They Tried to Ban | Dr. Pierre Kory* (2026-12-27) — https://www.youtube.com/watch?v=TClUZnorJxk
 
 ### Full Dallas Event — candidate ALLY (platformed by an ally channel)
-- [Stand Tall Israel] *Mosab Hassan Yousef Issues a Chilling Warning to America | Full Dallas Event* (2026-12-29) — https://www.youtube.com/watch?v=58cBb5gwT4c
+- [Stand Tall Israel] *Mosab Hassan Yousef Warns America: Before It's Too Late… | Full Dallas Event* (2026-12-29) — https://www.youtube.com/watch?v=58cBb5gwT4c
 
 ### Humza Yousaf — candidate HOSTILE / check orientation (boosted by a hostile channel)
 - [Owen Jones] *A Reckoning Is Coming Over Gaza – Humza Yousaf* (2026-12-16) — https://www.youtube.com/watch?v=AF2KyIwpi48
