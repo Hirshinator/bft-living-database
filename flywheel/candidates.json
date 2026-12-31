@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-30 23:39 UTC",
-  "count": 8,
+  "generated": "2026-12-31 20:24 UTC",
+  "count": 9,
   "candidates": [
     {
       "name": "Comedian Yechiel Jacobs",
@@ -93,15 +93,28 @@
       ]
     },
     {
-      "name": "Scott Thomas",
+      "name": "Scott Ritter",
+      "orientation": "hostile",
+      "signal": "candidate HOSTILE / check orientation (boosted by a hostile channel)",
+      "sources": [
+        {
+          "channel": "The Jimmy Dore Show",
+          "title": "“The Decision Has Been Made That Cuba Will Fall!” – Scott Ritter",
+          "date": "2026-12-31",
+          "link": "https://www.youtube.com/watch?v=zCGfwB0zHbQ"
+        }
+      ]
+    },
+    {
+      "name": "The Unknown",
       "orientation": "ally",
       "signal": "candidate ALLY (platformed by an ally channel)",
       "sources": [
         {
           "channel": "Stand Tall Israel",
-          "title": "Pastor Visits Israel. It Transformed His Life. | Scott Thomas",
-          "date": "2026-12-27",
-          "link": "https://www.youtube.com/watch?v=hnZFxf8RJtc"
+          "title": "Former Hamas Member: It's Time to Admit the Truth About Israel… | The Unknown",
+          "date": "2026-12-31",
+          "link": "https://www.youtube.com/watch?v=RNZYb6engOc"
         }
       ]
     },

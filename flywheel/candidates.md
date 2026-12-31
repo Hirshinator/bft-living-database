@@ -1,6 +1,6 @@
-# Flywheel candidates — 2026-12-30 23:39 UTC
+# Flywheel candidates — 2026-12-31 20:24 UTC
 
-8 new candidate(s) surfaced from monitored channels, not yet in the database.
+9 new candidate(s) surfaced from monitored channels, not yet in the database.
 Review, verify each on the record, then add. (Once added they drop off automatically.)
 
 ### Comedian Yechiel Jacobs — candidate ALLY (platformed by an ally channel)
@@ -23,8 +23,11 @@ Review, verify each on the record, then add. (Once added they drop off automatic
 ### Khaled Hassan — candidate ALLY (platformed by an ally channel)
 - [Stand Tall Israel] *He Left Islam and Became Jewish. It Cost Him Everything. | Khaled Hassan* (2026-12-29) — https://www.youtube.com/watch?v=xScmAOzglrA
 
-### Scott Thomas — candidate ALLY (platformed by an ally channel)
-- [Stand Tall Israel] *Pastor Visits Israel. It Transformed His Life. | Scott Thomas* (2026-12-27) — https://www.youtube.com/watch?v=hnZFxf8RJtc
+### Scott Ritter — candidate HOSTILE / check orientation (boosted by a hostile channel)
+- [The Jimmy Dore Show] *“The Decision Has Been Made That Cuba Will Fall!” – Scott Ritter* (2026-12-31) — https://www.youtube.com/watch?v=zCGfwB0zHbQ
+
+### The Unknown — candidate ALLY (platformed by an ally channel)
+- [Stand Tall Israel] *Former Hamas Member: It's Time to Admit the Truth About Israel… | The Unknown* (2026-12-31) — https://www.youtube.com/watch?v=RNZYb6engOc
 
 ### Yechiel Jacobs — candidate ALLY (platformed by an ally channel)
 - [StandWithUs] *Fighting Antisemitism One Joke at a Time | Yechiel Jacobs* (2026-12-29) — https://www.youtube.com/watch?v=3cu8X6l7HhQ
