@@ -1,7 +1,20 @@
 {
-  "generated": "2026-12-31 20:24 UTC",
-  "count": 9,
+  "generated": "2027-01-01 20:40 UTC",
+  "count": 10,
   "candidates": [
+    {
+      "name": "Chico Muya",
+      "orientation": "ally",
+      "signal": "candidate ALLY (platformed by an ally channel)",
+      "sources": [
+        {
+          "channel": "Stand Tall Israel",
+          "title": "What the World Could Learn From Israel | Chico Muya",
+          "date": "2026-12-31",
+          "link": "https://www.youtube.com/shorts/1TLa_vXMNog"
+        }
+      ]
+    },
     {
       "name": "Comedian Yechiel Jacobs",
       "orientation": "ally",
@@ -16,28 +29,15 @@
       ]
     },
     {
-      "name": "Dr. Pierre Kory",
-      "orientation": "hostile",
-      "signal": "candidate HOSTILE / check orientation (boosted by a hostile channel)",
-      "sources": [
-        {
-          "channel": "The Jimmy Dore Show",
-          "title": "Chlorine Dioxide: The Medicine They Tried to Ban | Dr. Pierre Kory",
-          "date": "2026-12-27",
-          "link": "https://www.youtube.com/watch?v=TClUZnorJxk"
-        }
-      ]
-    },
-    {
-      "name": "Full Dallas Event",
+      "name": "Elias Maron",
       "orientation": "ally",
       "signal": "candidate ALLY (platformed by an ally channel)",
       "sources": [
         {
           "channel": "Stand Tall Israel",
-          "title": "Mosab Hassan Yousef Warns America: Before It's Too Late… | Full Dallas Event",
-          "date": "2026-12-29",
-          "link": "https://www.youtube.com/watch?v=58cBb5gwT4c"
+          "title": "Raised as a Palestinian, He Discovered the Truth at 16 | Elias Maron",
+          "date": "2027-01-01",
+          "link": "https://www.youtube.com/watch?v=8kL4hU1crVo"
         }
       ]
     },
@@ -80,15 +80,40 @@
       ]
     },
     {
-      "name": "Khaled Hassan",
+      "name": "Jonathan Conricus",
       "orientation": "ally",
       "signal": "candidate ALLY (platformed by an ally channel)",
       "sources": [
         {
           "channel": "Stand Tall Israel",
-          "title": "He Left Islam and Became Jewish. It Cost Him Everything. | Khaled Hassan",
-          "date": "2026-12-29",
-          "link": "https://www.youtube.com/watch?v=xScmAOzglrA"
+          "title": "Israel Has Crushed Its Enemies — But the REAL Threat Remains… | Jonathan Conricus",
+          "date": "2026-12-31",
+          "link": "https://www.youtube.com/watch?v=fhjE7YXPm0w"
+        }
+      ]
+    },
+    {
+      "name": "Lucas Gage",
+      "orientation": "ally",
+      "signal": "candidate ALLY (platformed by an ally channel)",
+      "sources": [
+        {
+          "channel": "Stand Tall Israel",
+          "title": "Why Anti-Semitic Conspiracy Theories Are Addictive | Lucas Gage",
+          "date": "2027-01-01",
+          "link": "https://www.youtube.com/shorts/uXLzehUA0_k"
+        },
+        {
+          "channel": "Stand Tall Israel",
+          "title": "From Hatred to Shabbat! | Lucas Gage",
+          "date": "2027-01-01",
+          "link": "https://www.youtube.com/shorts/dFk771lJPhw"
+        },
+        {
+          "channel": "Stand Tall Israel",
+          "title": "I Hated Jews and Israel… Until I Discovered the TRUTH | Lucas Gage",
+          "date": "2027-01-01",
+          "link": "https://www.youtube.com/watch?v=sF9afpn7aX0"
         }
       ]
     },

@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-31 20:28 UTC",
+  "generated": "2027-01-01 20:44 UTC",
   "monitored_total": 1250,
   "swept_this_run": 250,
-  "cursor": 915,
+  "cursor": 1165,
   "count": 120,
   "mentions": [
     {
@@ -348,12 +348,39 @@
       "confidence": "high"
     },
     {
+      "entity": "Nick Fuentes",
+      "stance": "",
+      "title": "Meet John McEntee , the Israel Critic Nick Fuentes Wants to Succeed Trump - Haaretz",
+      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNNWdEbTZxOWhCeDU3SVZYRm5rcVIzQ1lhOFVhSzFNRjZqcnY1WFhBcTY0MXZ5ZGtHUnRWUktReFJpdDhYVmJuam0xMHMwRTkwTXVfMEt3ZXZfR1NwczAxWVhMYmdzQmVxRExoVVEtTEVKQlY2dWdnQ1FuRU9Jb09talQ1eGtCUEk3a21lWEpDOWpVaGVCUTlVSUtnZWE2anhnRkluRllCdWtHNUZ2VHViTDF2UFJJSDF1OFktQk40Q3M1djdjaTJiczNoNkpJZTBTaHI1WnI1TnBKTVlDUzlOVVRuaF9BdXNTXy12MTM2WTBxOFVlZF8wVkNQczJkV3BJck5jR2VkMW9vOGpU?oc=5",
+      "date": "Wed, 30 Dec 2026 20:24:00 GMT",
+      "source": "Haaretz",
+      "confidence": "high"
+    },
+    {
+      "entity": "Ro Khanna",
+      "stance": "",
+      "title": "Ro Khanna calls out Schumer for excluding anti-Israel senators from key committees - Washington Examiner",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYXVoX1g3aWdPTnFXaUdxX2VOaE1PVGl0Y2ctaklZSDU2MXhjTUZzc2V6Q3YxN05wRV9UeXNvWDBUMml0UmE5MVo4eGhqbGJDVko5NHJfM2ZXbVZhV0Z6azhlb01rMXBvTUVWNV9ZeE1Ganp3QkcyV0FIc055NG9pWGhaempNYU9wd3hFZnZQVVFmWE9oTGtRaTFPTjd0QVJJVlNhZ2dlZ01wM0NJcDQwUjdKenI?oc=5",
+      "date": "Wed, 30 Dec 2026 18:12:56 GMT",
+      "source": "Washington Examiner",
+      "confidence": "high"
+    },
+    {
       "entity": "Marc Rowan",
       "stance": "",
       "title": "Lauder steps down from WJC, tapping Daniel Lubetzky, Marc Rowan as successors - eJewishPhilanthropy",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRnhLdE80Zjl3eGRtNXA4U29aSFcyMkpkWF96ODJWMW1aYko2c0pvd0F3allYSmM1Umh2TTVpYS1wN0NNM19rZU5GdGVTX0xWUGI0YmF1VlQ0VDNUb1IxbWt5ZWh4a0NCU01LcTVBcTl3ZVF5VHNQcmR3Mng5V3U4TGwzTEx3STlQQnRSYV9XYzNoYkJ6TFhvZ05DekhTYUQxWWVXclBFSVBMcWxqRldtaURGSmw4UU9SRDRGSS1ZVQ?oc=5",
       "date": "Wed, 30 Dec 2026 16:19:12 GMT",
       "source": "eJewishPhilanthropy",
+      "confidence": "high"
+    },
+    {
+      "entity": "Shopify",
+      "stance": "",
+      "title": "Shopify President Advocates Chabad’s Way with Antisemitism - Anash.org",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOU0NaaGItQzV3U3pZamRRRjJxRW9kMERMWVZpMHpzRGNnd3pYOTdBSVFra2U2bW1wUTBXM1dWRlBsUUZrVDJGMU5Ra2ZRMXZtWUlrUTJUbERWelRGa3JXSlJReTBRbW1UVU1xeVhsMjhpSm8yRUd1cUFxSlQtZ3JnNktQeXB4QQ?oc=5",
+      "date": "Wed, 30 Dec 2026 14:02:00 GMT",
+      "source": "Anash.org",
       "confidence": "high"
     },
     {
@@ -1056,33 +1083,6 @@
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNelNpSDk1SjNvSnFIOFhCRnpVaXAzVXhoQnB2dlJ6N3U4TnFhQlpacVVNOVNsaHpTWFhFOEdDQ1FScDhfX21rNkZ2YXZjVkYyakFJRXY5eklzZUR1WnMtZ0ZtbGlYekNiTFNrOXVqem5Xc29iZjR6UVlraTduVkI3TE5OVHdOMW9KQkFMMk1LdGFNR05HLVQzZG5fUWUyQmpuQ29DdVVZLXF2ejRBR1Nyd25RWEVXUGFoZXAzX2piWnVPUQ?oc=5",
       "date": "Wed, 23 Sep 2026 22:31:49 GMT",
       "source": "i24NEWS",
-      "confidence": "high"
-    },
-    {
-      "entity": "Daily Wire",
-      "stance": "",
-      "title": "Israeli Ambassador’s Son ‘Fighting For His Life’ After Palestinian Terrorist Ramming - The Daily Wire",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVTVNSEVrUGVRUF8yeVBXMDhmaHo0OHh0OUhva1V2Z1VqYVlIaWh5MUV2V2FLNmUza2VqLXFmcV9GS2hWeDYzYW11WHc1RUN5UlJsbG8yX0xBeThscDFRQUpndmw3S2JvMmpwd1NRSG5OWFlqMEs2R3RraFlfdkFjbEtLVjhQRkVKYm5ZMnRmbUxvSm1PYlBlUklTdFB6UHkxc3Rub0Y4R1djc1p2SXMxby1B?oc=5",
-      "date": "Wed, 23 Sep 2026 22:21:15 GMT",
-      "source": "The Daily Wire",
-      "confidence": "high"
-    },
-    {
-      "entity": "Hakeem Jeffries",
-      "stance": "",
-      "title": "House Minority Leader Jeffries Says High Diesel Costs Due to Iran War - c-span.org",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNGNvZ3JzR0lSSWU0dEpHX1FlclIwbU1zTkg0RzE0b1ZhZV9FRVc5aGk4dVhHX3pVY3VPTmJaeXcwQ2hwTXVpN3c3VW9hM3YtdzFTSlAxWjNMbDJmUGllWk82eHg1WVVJc2NXa0pmeTBqS1JsZWx3Ql9OdGU3elI0UXlSWUNuVlRBdkNIRWpVWWszMFZTTWdxaDdEWG1rRDB4VmYxRzFJTTBHSGN3QVdLOVd6Nm1MR1pfTGdmemV3?oc=5",
-      "date": "Wed, 23 Sep 2026 20:35:49 GMT",
-      "source": "c-span.org",
-      "confidence": "high"
-    },
-    {
-      "entity": "Hakeem Jeffries",
-      "stance": "",
-      "title": "House Minority Leader Jeffries Says High Diesel Costs Due to Iran War - C-SPAN",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNGNvZ3JzR0lSSWU0dEpHX1FlclIwbU1zTkg0RzE0b1ZhZV9FRVc5aGk4dVhHX3pVY3VPTmJaeXcwQ2hwTXVpN3c3VW9hM3YtdzFTSlAxWjNMbDJmUGllWk82eHg1WVVJc2NXa0pmeTBqS1JsZWx3Ql9OdGU3elI0UXlSWUNuVlRBdkNIRWpVWWszMFZTTWdxaDdEWG1rRDB4VmYxRzFJTTBHSGN3QVdLOVd6Nm1MR1pfTGdmemV3?oc=5",
-      "date": "Wed, 23 Sep 2026 20:35:49 GMT",
-      "source": "C-SPAN",
       "confidence": "high"
     }
   ]

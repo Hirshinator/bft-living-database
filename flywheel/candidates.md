@@ -1,16 +1,16 @@
-# Flywheel candidates — 2026-12-31 20:24 UTC
+# Flywheel candidates — 2027-01-01 20:40 UTC
 
-9 new candidate(s) surfaced from monitored channels, not yet in the database.
+10 new candidate(s) surfaced from monitored channels, not yet in the database.
 Review, verify each on the record, then add. (Once added they drop off automatically.)
+
+### Chico Muya — candidate ALLY (platformed by an ally channel)
+- [Stand Tall Israel] *What the World Could Learn From Israel | Chico Muya* (2026-12-31) — https://www.youtube.com/shorts/1TLa_vXMNog
 
 ### Comedian Yechiel Jacobs — candidate ALLY (platformed by an ally channel)
 - [StandWithUs] *From First Video to Fighting Hate With Humor | Comedian Yechiel Jacobs* (2026-12-30) — https://www.youtube.com/watch?v=Lht4xpdWSj0
 
-### Dr. Pierre Kory — candidate HOSTILE / check orientation (boosted by a hostile channel)
-- [The Jimmy Dore Show] *Chlorine Dioxide: The Medicine They Tried to Ban | Dr. Pierre Kory* (2026-12-27) — https://www.youtube.com/watch?v=TClUZnorJxk
-
-### Full Dallas Event — candidate ALLY (platformed by an ally channel)
-- [Stand Tall Israel] *Mosab Hassan Yousef Warns America: Before It's Too Late… | Full Dallas Event* (2026-12-29) — https://www.youtube.com/watch?v=58cBb5gwT4c
+### Elias Maron — candidate ALLY (platformed by an ally channel)
+- [Stand Tall Israel] *Raised as a Palestinian, He Discovered the Truth at 16 | Elias Maron* (2027-01-01) — https://www.youtube.com/watch?v=8kL4hU1crVo
 
 ### Humza Yousaf — candidate HOSTILE / check orientation (boosted by a hostile channel)
 - [Owen Jones] *A Reckoning Is Coming Over Gaza – Humza Yousaf* (2026-12-16) — https://www.youtube.com/watch?v=AF2KyIwpi48
@@ -20,8 +20,13 @@ Review, verify each on the record, then add. (Once added they drop off automatic
 - [IsraelFriends] *Bridge the Ocean: A Live Symposium | Israel Friends* (2026-11-12) — https://www.youtube.com/watch?v=SnyY_zhnD4Q
 - [IsraelFriends] *From the streets of Israel | Israel Friends* (2026-10-06) — https://www.youtube.com/watch?v=kM4MvLCKoKE
 
-### Khaled Hassan — candidate ALLY (platformed by an ally channel)
-- [Stand Tall Israel] *He Left Islam and Became Jewish. It Cost Him Everything. | Khaled Hassan* (2026-12-29) — https://www.youtube.com/watch?v=xScmAOzglrA
+### Jonathan Conricus — candidate ALLY (platformed by an ally channel)
+- [Stand Tall Israel] *Israel Has Crushed Its Enemies — But the REAL Threat Remains… | Jonathan Conricus* (2026-12-31) — https://www.youtube.com/watch?v=fhjE7YXPm0w
+
+### Lucas Gage — candidate ALLY (platformed by an ally channel)
+- [Stand Tall Israel] *Why Anti-Semitic Conspiracy Theories Are Addictive | Lucas Gage* (2027-01-01) — https://www.youtube.com/shorts/uXLzehUA0_k
+- [Stand Tall Israel] *From Hatred to Shabbat! | Lucas Gage* (2027-01-01) — https://www.youtube.com/shorts/dFk771lJPhw
+- [Stand Tall Israel] *I Hated Jews and Israel… Until I Discovered the TRUTH | Lucas Gage* (2027-01-01) — https://www.youtube.com/watch?v=sF9afpn7aX0
 
 ### Scott Ritter — candidate HOSTILE / check orientation (boosted by a hostile channel)
 - [The Jimmy Dore Show] *“The Decision Has Been Made That Cuba Will Fall!” – Scott Ritter* (2026-12-31) — https://www.youtube.com/watch?v=zCGfwB0zHbQ
